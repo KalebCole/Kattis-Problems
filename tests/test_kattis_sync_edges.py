@@ -125,7 +125,7 @@ class SyncEdgeTests(unittest.TestCase):
                 },
                 {
                     "slug": "medium",
-                    "title": "Medium \\| Pipe",
+                    "title": "Medium | Pipe",
                     "solved": True,
                     "difficulty": 2.2,
                     "tier": "Medium",
@@ -167,7 +167,8 @@ class SyncEdgeTests(unittest.TestCase):
         hardest = generated["docs/by-difficulty-hard.md"]
         easiest = generated["docs/by-difficulty-easy.md"]
 
-        self.assertIn("Medium \\\\| Pipe", readme)
+        self.assertIn("Medium \\| Pipe", readme)
+        self.assertNotIn("[Medium | Pipe]", readme)
 
         self.assertLess(hardest.find("/hard)"), hardest.find("/medium)"))
         self.assertLess(hardest.find("/medium)"), hardest.find("/easy)"))
