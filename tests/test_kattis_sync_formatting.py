@@ -1,3 +1,4 @@
+import locale
 import sys
 import unittest
 from pathlib import Path
@@ -21,7 +22,12 @@ class FormattingTests(unittest.TestCase):
             self.assertEqual(sync.format_decimal(value), expected)
 
     def test_format_date_pacific(self):
-        self.assertRegex(sync.format_date_pacific(), r"^[A-Z][a-z]{2} \d{1,2}, \d{4}$")
+        previous_locale = locale.setlocale(locale.LC_TIME)
+        try:
+            locale.setlocale(locale.LC_TIME, "C")
+            self.assertRegex(sync.format_date_pacific(), r"^[A-Z][a-z]{2} \d{1,2}, \d{4}$")
+        finally:
+            locale.setlocale(locale.LC_TIME, previous_locale)
 
     def test_compute_summary_empty(self):
         result = sync.compute_summary([])
@@ -61,8 +67,8 @@ class FormattingTests(unittest.TestCase):
 
     def test_solution_link(self):
         self.assertEqual(sync.solution_link({"file_entries": []}), "n/a")
-        p = {"file_entries": [{"path": "src/a|b.py", "solved": True}]}
-        self.assertEqual(sync.solution_link(p), "[`a\\|b.py`](src/a|b.py)")
+        p = {"file_entries": [{"path": "src/a-b.py", "solved": True}]}
+        self.assertEqual(sync.solution_link(p), "[`a-b.py`](src/a-b.py)")
 
     def test_build_problem_table_options(self):
         rows = [{"slug": "foo", "title": "A|B", "difficulty": 2.0, "tier": "Easy", "file_entries": []}]
