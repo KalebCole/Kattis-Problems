@@ -5,6 +5,7 @@ Difficulty tiers use Easy < 2.0, Medium 2.0 to < 3.0, and Hard >= 3.0.
 """
 import argparse
 import difflib
+import html
 import json
 import re
 import sys
@@ -30,6 +31,18 @@ def slugify(stem):
 def tier(score):
     return "Easy" if score < 2 else "Medium" if score < 3 else "Hard"
 
+def parse_problem_html(source):
+    heading = re.search(r'<h1\b[^>]*class=["\'][^"\']*book-page-heading[^"\']*["\'][^>]*>(.*?)</h1>', source, re.I | re.S)
+    difficulty = re.search(r'<span\b[^>]*class=["\'][^"\']*difficulty_number[^"\']*["\'][^>]*>(.*?)</span>', source, re.I | re.S)
+    if not heading or not difficulty:
+        raise ValueError("Kattis title or difficulty not found")
+    title = html.unescape(re.sub(r"<[^>]+>", "", heading.group(1))).strip()
+    title = re.sub(r"\s+", " ", title).replace("\u2014", " - ")
+    numbers = re.findall(r"[0-9]+(?:\.[0-9]+)?", html.unescape(re.sub(r"<[^>]+>", "", difficulty.group(1))))
+    if not numbers:
+        raise ValueError("Kattis difficulty score not found")
+    return {"title": title, "difficulty": float(numbers[-1])}
+
 def scan(root=ROOT):
     problems = {}
     for folder, solved in (("Solved", True), ("Not_Solved_Backlog", False)):
@@ -47,10 +60,7 @@ def scan(root=ROOT):
 def fetch(slug):
     req = Request(f"https://open.kattis.com/problems/{slug}", headers={"User-Agent": "Kattis-Problems-sync/1.0"})
     with urlopen(req, timeout=15) as response: html = response.read().decode("utf-8", "replace")
-    title = re.search(r'<title>\s*(.*?)\s*(?:\||-).*?Kattis', html, re.I)
-    score = re.search(r'(?:difficulty|problem-difficulty)[^>]*>\s*([0-9]+(?:\.[0-9]+)?)', html, re.I)
-    if not title or not score: raise ValueError("Kattis title or difficulty not found")
-    return {"title": re.sub(r"\s+", " ", title.group(1)), "difficulty": float(score.group(1))}
+    return parse_problem_html(html)
 
 def generate(offline=False):
     old = json.loads(DATA.read_text()) if DATA.exists() else {"problems": []}
@@ -68,7 +78,14 @@ def generate(offline=False):
         return item
     with ThreadPoolExecutor(max_workers=4) as pool: results = list(pool.map(enrich, rows.values()))
     results.sort(key=lambda x: x["slug"])
-    return {"difficulty_tiers": {"Easy": "< 2.0", "Medium": "2.0 to < 3.0", "Hard": ">= 3.0"}, "problems": results}
+    solved = [p for p in results if p["solved"]]
+    langs = {}
+    difficulties = {name: 0 for name in ("Easy", "Medium", "Hard", "Unrated")}
+    for p in solved:
+        for lang, count in p["language_file_counts"].items(): langs[lang] = langs.get(lang, 0) + count
+        difficulties[p.get("tier", "Unrated")] += 1
+    summary = {"solved_count": len(solved), "backlog_count": sum(not p["solved"] for p in results), "language_counts": dict(sorted(langs.items())), "lines_of_code": sum(p["lines_of_code"] for p in solved), "difficulty_counts": difficulties}
+    return {"difficulty_tiers": {"Easy": "< 2.0", "Medium": "2.0 to < 3.0", "Hard": ">= 3.0"}, "summary": summary, "problems": results}
 
 def main():
     parser = argparse.ArgumentParser()
