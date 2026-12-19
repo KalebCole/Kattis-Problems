@@ -33,7 +33,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 13,
+          "loc": 10,
           "path": "Solved/Aaah.java",
           "solved": true
         }
@@ -44,7 +44,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 13,
+      "lines_of_code": 10,
       "slug": "aaah",
       "solved": true,
       "tier": "Easy",
@@ -55,7 +55,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 91,
+          "loc": 82,
           "path": "Solved/ABCString.java",
           "solved": true
         }
@@ -66,7 +66,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 91,
+      "lines_of_code": 82,
       "slug": "abcstring",
       "solved": true,
       "tier": "Medium",
@@ -77,7 +77,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 33,
+          "loc": 29,
           "path": "Solved/Akcija.java",
           "solved": true
         }
@@ -88,7 +88,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 33,
+      "lines_of_code": 29,
       "slug": "akcija",
       "solved": true,
       "tier": "Easy",
@@ -121,7 +121,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 43,
+          "loc": 36,
           "path": "Solved/AlienNumbers.java",
           "solved": true
         }
@@ -132,7 +132,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 43,
+      "lines_of_code": 36,
       "slug": "aliennumbers",
       "solved": true,
       "tier": "Easy",
@@ -143,7 +143,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 24,
+          "loc": 22,
           "path": "Solved/AlphabetSpam.java",
           "solved": true
         }
@@ -154,7 +154,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 24,
+      "lines_of_code": 22,
       "slug": "alphabetspam",
       "solved": true,
       "tier": "Easy",
@@ -165,7 +165,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 57,
+          "loc": 48,
           "path": "Solved/Anti11.java",
           "solved": true
         }
@@ -176,7 +176,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 57,
+      "lines_of_code": 48,
       "slug": "anti11",
       "solved": true,
       "tier": "Easy",
@@ -187,7 +187,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 41,
+          "loc": 39,
           "path": "Solved/AntiPalindrome.java",
           "solved": true
         }
@@ -198,7 +198,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 41,
+      "lines_of_code": 39,
       "slug": "antipalindrome",
       "solved": true,
       "tier": "Easy",
@@ -228,7 +228,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 73,
+          "loc": 66,
           "path": "Solved/APivotalQuestion.java",
           "solved": true
         }
@@ -239,7 +239,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 73,
+      "lines_of_code": 66,
       "slug": "apivotalquestion",
       "solved": true,
       "tier": "Medium",
@@ -249,7 +249,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 26,
+          "loc": 23,
           "path": "Solved/army_strength.py",
           "solved": true
         }
@@ -260,7 +260,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 26,
+      "lines_of_code": 23,
       "slug": "armystrength",
       "solved": true
     },
@@ -268,7 +268,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 23,
+          "loc": 19,
           "path": "Solved/AToB.java",
           "solved": true
         }
@@ -279,7 +279,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 23,
+      "lines_of_code": 19,
       "slug": "atob",
       "solved": true
     },
@@ -288,7 +288,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 28,
+          "loc": 24,
           "path": "Solved/Attendence.java",
           "solved": true
         }
@@ -299,7 +299,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 28,
+      "lines_of_code": 24,
       "slug": "attendance2",
       "solved": true,
       "tier": "Easy",
@@ -310,7 +310,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 15,
+          "loc": 12,
           "path": "Solved/Autori.java",
           "solved": true
         }
@@ -321,7 +321,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 15,
+      "lines_of_code": 12,
       "slug": "autori",
       "solved": true,
       "tier": "Easy",
@@ -331,7 +331,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 9,
+          "loc": 6,
           "path": "Solved/avg_char.py",
           "solved": true
         }
@@ -342,7 +342,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 9,
+      "lines_of_code": 6,
       "slug": "avgchar",
       "solved": true
     },
@@ -351,7 +351,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 21,
+          "loc": 19,
           "path": "Solved/BabyBites.java",
           "solved": true
         }
@@ -362,7 +362,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 21,
+      "lines_of_code": 19,
       "slug": "babybites",
       "solved": true,
       "tier": "Easy",
@@ -373,7 +373,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 32,
+          "loc": 30,
           "path": "Solved/Backspace.java",
           "solved": true
         }
@@ -384,7 +384,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 32,
+      "lines_of_code": 30,
       "slug": "backspace",
       "solved": true,
       "tier": "Easy",
@@ -395,7 +395,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 122,
+          "loc": 101,
           "path": "Solved/Beehives.java",
           "solved": true
         }
@@ -406,7 +406,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 122,
+      "lines_of_code": 101,
       "slug": "beehives",
       "solved": true,
       "tier": "Easy",
@@ -417,7 +417,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 36,
+          "loc": 33,
           "path": "Solved/bela.py",
           "solved": true
         }
@@ -428,7 +428,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 36,
+      "lines_of_code": 33,
       "slug": "bela",
       "solved": true,
       "tier": "Easy",
@@ -468,13 +468,13 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 69,
+          "loc": 64,
           "path": "Solved/BiasedStandings.java",
           "solved": true
         },
         {
           "language": "Python",
-          "loc": 20,
+          "loc": 14,
           "path": "Solved/biased.py",
           "solved": true
         }
@@ -487,7 +487,7 @@
         "Java": 1,
         "Python": 1
       },
-      "lines_of_code": 89,
+      "lines_of_code": 78,
       "slug": "biased",
       "solved": true
     },
@@ -495,7 +495,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 181,
+          "loc": 166,
           "path": "Solved/BinaryWatch.java",
           "solved": true
         }
@@ -506,7 +506,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 181,
+      "lines_of_code": 166,
       "slug": "binarywatch",
       "solved": true
     },
@@ -514,7 +514,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 68,
+          "loc": 59,
           "path": "Solved/BirthdayMemorization.java",
           "solved": true
         }
@@ -525,7 +525,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 68,
+      "lines_of_code": 59,
       "slug": "birthdaymemorization",
       "solved": true
     },
@@ -533,7 +533,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 20,
+          "loc": 19,
           "path": "Solved/BlueWaffle.java",
           "solved": true
         }
@@ -544,7 +544,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 20,
+      "lines_of_code": 19,
       "slug": "bluewaffle",
       "solved": true
     },
@@ -553,7 +553,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 39,
+          "loc": 31,
           "path": "Solved/BobbysBet.java",
           "solved": true
         }
@@ -564,7 +564,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 39,
+      "lines_of_code": 31,
       "slug": "bobby",
       "solved": true,
       "tier": "Easy",
@@ -575,7 +575,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 120,
+          "loc": 103,
           "path": "Solved/BootstrappingNumber.java",
           "solved": true
         }
@@ -586,7 +586,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 120,
+      "lines_of_code": 103,
       "slug": "bootstrappingnumber",
       "solved": true,
       "tier": "Easy",
@@ -597,7 +597,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 54,
+          "loc": 51,
           "path": "Solved/BoundingRobots.java",
           "solved": true
         }
@@ -608,7 +608,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 54,
+      "lines_of_code": 51,
       "slug": "boundingrobots",
       "solved": true,
       "tier": "Easy",
@@ -619,7 +619,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 15,
+          "loc": 13,
           "path": "Solved/BuildingPyramids.java",
           "solved": true
         }
@@ -630,7 +630,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 15,
+      "lines_of_code": 13,
       "slug": "buildingpyramids",
       "solved": true,
       "tier": "Easy",
@@ -641,13 +641,13 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 96,
+          "loc": 84,
           "path": "Solved/BusySchedule.java",
           "solved": true
         },
         {
           "language": "Python",
-          "loc": 42,
+          "loc": 33,
           "path": "Solved/busy_schedule.py",
           "solved": true
         }
@@ -660,7 +660,7 @@
         "Java": 1,
         "Python": 1
       },
-      "lines_of_code": 138,
+      "lines_of_code": 117,
       "slug": "busyschedule",
       "solved": true,
       "tier": "Easy",
@@ -712,7 +712,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 16,
+          "loc": 14,
           "path": "Solved/cetvrta.py",
           "solved": true
         }
@@ -723,7 +723,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 16,
+      "lines_of_code": 14,
       "slug": "cetvrta",
       "solved": true,
       "tier": "Easy",
@@ -734,7 +734,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 32,
+          "loc": 30,
           "path": "Solved/ChampernowneCount.java",
           "solved": true
         }
@@ -745,7 +745,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 32,
+      "lines_of_code": 30,
       "slug": "champernownecount",
       "solved": true,
       "tier": "Medium",
@@ -756,7 +756,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 51,
+          "loc": 46,
           "path": "Solved/ChartingProgress.java",
           "solved": true
         }
@@ -767,7 +767,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 51,
+      "lines_of_code": 46,
       "slug": "chartingprogress",
       "solved": true,
       "tier": "Medium",
@@ -778,7 +778,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 60,
+          "loc": 53,
           "path": "Solved/ClassFieldTrip.java",
           "solved": true
         }
@@ -789,7 +789,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 60,
+      "lines_of_code": 53,
       "slug": "classfieldtrip",
       "solved": true,
       "tier": "Easy",
@@ -800,7 +800,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 20,
+          "loc": 19,
           "path": "Solved/ClimbingWorm.java",
           "solved": true
         }
@@ -811,7 +811,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 20,
+      "lines_of_code": 19,
       "slug": "climbingworm",
       "solved": true,
       "tier": "Easy",
@@ -822,7 +822,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 30,
+          "loc": 28,
           "path": "Solved/Cocktail.java",
           "solved": true
         }
@@ -833,7 +833,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 30,
+      "lines_of_code": 28,
       "slug": "cocktail",
       "solved": true,
       "tier": "Easy",
@@ -844,7 +844,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 28,
+          "loc": 24,
           "path": "Solved/Cokolada.java",
           "solved": true
         }
@@ -855,7 +855,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 28,
+      "lines_of_code": 24,
       "slug": "cokolada",
       "solved": true,
       "tier": "Easy",
@@ -867,7 +867,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 10,
+          "loc": 7,
           "path": "Solved/cold_puter_science.py",
           "solved": true
         }
@@ -878,7 +878,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 10,
+      "lines_of_code": 7,
       "slug": "cold",
       "solved": true,
       "tier": "Easy",
@@ -890,7 +890,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 23,
+          "loc": 18,
           "path": "Solved/socks.py",
           "solved": true
         }
@@ -901,7 +901,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 23,
+      "lines_of_code": 18,
       "slug": "color",
       "solved": true,
       "tier": "Easy",
@@ -931,7 +931,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 37,
+          "loc": 31,
           "path": "Solved/CookingWater.java",
           "solved": true
         }
@@ -942,7 +942,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 37,
+      "lines_of_code": 31,
       "slug": "cookingwater",
       "solved": true,
       "tier": "Easy",
@@ -974,7 +974,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 51,
+          "loc": 48,
           "path": "Solved/CPRNumber.java",
           "solved": true
         }
@@ -985,7 +985,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 51,
+      "lines_of_code": 48,
       "slug": "cprnumber",
       "solved": true
     },
@@ -994,7 +994,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 57,
+          "loc": 48,
           "path": "Solved/CutTheNegativity.java",
           "solved": true
         }
@@ -1005,7 +1005,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 57,
+      "lines_of_code": 48,
       "slug": "cutthenegativity",
       "solved": true,
       "tier": "Easy",
@@ -1016,7 +1016,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 183,
+          "loc": 161,
           "path": "Solved/CyclicalPeriods.java",
           "solved": true
         }
@@ -1027,7 +1027,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 183,
+      "lines_of_code": 161,
       "slug": "cyclicalperiods",
       "solved": true,
       "tier": "Easy",
@@ -1037,7 +1037,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 45,
+          "loc": 41,
           "path": "Solved/DaylightSavingTime.java",
           "solved": true
         }
@@ -1048,7 +1048,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 45,
+      "lines_of_code": 41,
       "slug": "daylightsavingtime",
       "solved": true
     },
@@ -1076,7 +1076,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 64,
+          "loc": 60,
           "path": "Solved/DelimiterSoup.java",
           "solved": true
         }
@@ -1087,7 +1087,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 64,
+      "lines_of_code": 60,
       "slug": "delimitersoup",
       "solved": true,
       "tier": "Easy",
@@ -1098,7 +1098,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 70,
+          "loc": 63,
           "path": "Solved/DiceCup.java",
           "solved": true
         }
@@ -1109,7 +1109,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 70,
+      "lines_of_code": 63,
       "slug": "dicecup",
       "solved": true,
       "tier": "Easy",
@@ -1120,7 +1120,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 39,
+          "loc": 29,
           "path": "Solved/DiceGame.java",
           "solved": true
         }
@@ -1131,7 +1131,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 39,
+      "lines_of_code": 29,
       "slug": "dicegame",
       "solved": true,
       "tier": "Easy",
@@ -1141,7 +1141,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 234,
+          "loc": 218,
           "path": "Solved/DigitalDisplay.java",
           "solved": true
         }
@@ -1152,7 +1152,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 234,
+      "lines_of_code": 218,
       "slug": "digitaldisplay",
       "solved": true
     },
@@ -1161,7 +1161,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 26,
+          "loc": 23,
           "path": "Solved/Digits.java",
           "solved": true
         }
@@ -1172,7 +1172,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 26,
+      "lines_of_code": 23,
       "slug": "digits",
       "solved": true,
       "tier": "Easy",
@@ -1204,7 +1204,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 59,
+          "loc": 54,
           "path": "Solved/DivisibleBy100.java",
           "solved": true
         }
@@ -1215,7 +1215,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 59,
+      "lines_of_code": 54,
       "slug": "divisibleby100",
       "solved": true
     },
@@ -1223,7 +1223,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 86,
+          "loc": 79,
           "path": "Solved/DivisibleSubsequences.java",
           "solved": true
         }
@@ -1234,7 +1234,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 86,
+      "lines_of_code": 79,
       "slug": "divisiblesubsequences",
       "solved": true
     },
@@ -1243,7 +1243,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 53,
+          "loc": 49,
           "path": "Solved/DontBeFake.java",
           "solved": true
         }
@@ -1254,7 +1254,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 53,
+      "lines_of_code": 49,
       "slug": "dontbefake",
       "solved": true,
       "tier": "Easy",
@@ -1287,7 +1287,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 8,
+          "loc": 7,
           "path": "Solved/double_password.py",
           "solved": true
         }
@@ -1298,7 +1298,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 8,
+      "lines_of_code": 7,
       "slug": "doublepassword",
       "solved": true,
       "tier": "Easy",
@@ -1309,7 +1309,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 10,
+          "loc": 8,
           "path": "Solved/EchoEchoEcho.java",
           "solved": true
         }
@@ -1320,7 +1320,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 10,
+      "lines_of_code": 8,
       "slug": "echoechoecho",
       "solved": true,
       "tier": "Easy",
@@ -1331,7 +1331,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 22,
+          "loc": 19,
           "path": "Solved/ElectricalOutlets.java",
           "solved": true
         }
@@ -1342,7 +1342,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 22,
+      "lines_of_code": 19,
       "slug": "electricaloutlets",
       "solved": true,
       "tier": "Easy",
@@ -1353,7 +1353,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 91,
+          "loc": 78,
           "path": "Solved/Eligibility.java",
           "solved": true
         }
@@ -1364,7 +1364,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 91,
+      "lines_of_code": 78,
       "slug": "eligibility",
       "solved": true,
       "tier": "Easy",
@@ -1375,7 +1375,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 17,
+          "loc": 15,
           "path": "Solved/epig_dance_off.py",
           "solved": true
         }
@@ -1386,7 +1386,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 17,
+      "lines_of_code": 15,
       "slug": "epigdanceoff",
       "solved": true,
       "tier": "Easy",
@@ -1397,7 +1397,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 26,
+          "loc": 23,
           "path": "Solved/Espresso.java",
           "solved": true
         }
@@ -1408,7 +1408,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 26,
+      "lines_of_code": 23,
       "slug": "espresso",
       "solved": true,
       "tier": "Easy",
@@ -1419,7 +1419,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 59,
+          "loc": 49,
           "path": "Solved/EspressoBucks.java",
           "solved": true
         }
@@ -1430,7 +1430,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 59,
+      "lines_of_code": 49,
       "slug": "espressobucks",
       "solved": true,
       "tier": "Easy",
@@ -1441,7 +1441,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 25,
+          "loc": 20,
           "path": "Solved/EulersNumber.java",
           "solved": true
         }
@@ -1452,7 +1452,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 25,
+      "lines_of_code": 20,
       "slug": "eulersnumber",
       "solved": true,
       "tier": "Easy",
@@ -1463,7 +1463,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 29,
+          "loc": 23,
           "path": "Solved/Exam.java",
           "solved": true
         }
@@ -1474,7 +1474,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 29,
+      "lines_of_code": 23,
       "slug": "exam",
       "solved": true,
       "tier": "Easy",
@@ -1484,7 +1484,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 62,
+          "loc": 47,
           "path": "Solved/ExamRedistribution.java",
           "solved": true
         }
@@ -1495,7 +1495,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 62,
+      "lines_of_code": 47,
       "slug": "examredistribution",
       "solved": true
     },
@@ -1504,7 +1504,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 28,
+          "loc": 27,
           "path": "Solved/FadingWind.java",
           "solved": true
         }
@@ -1515,7 +1515,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 28,
+      "lines_of_code": 27,
       "slug": "fadingwind",
       "solved": true,
       "tier": "Easy",
@@ -1548,7 +1548,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 27,
+          "loc": 24,
           "path": "Solved/FallingApart.java",
           "solved": true
         }
@@ -1559,7 +1559,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 27,
+      "lines_of_code": 24,
       "slug": "fallingapart",
       "solved": true,
       "tier": "Easy",
@@ -1570,7 +1570,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 17,
+          "loc": 12,
           "path": "Solved/FindingAnA.java",
           "solved": true
         }
@@ -1581,7 +1581,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 17,
+      "lines_of_code": 12,
       "slug": "findingana",
       "solved": true,
       "tier": "Easy",
@@ -1613,7 +1613,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 46,
+          "loc": 42,
           "path": "Solved/Frogger1DEasy.java",
           "solved": true
         }
@@ -1624,7 +1624,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 46,
+      "lines_of_code": 42,
       "slug": "frogger1deasy",
       "solved": true
     },
@@ -1652,7 +1652,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 15,
+          "loc": 13,
           "path": "Solved/FYI.java",
           "solved": true
         }
@@ -1663,7 +1663,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 15,
+      "lines_of_code": 13,
       "slug": "fyi",
       "solved": true,
       "tier": "Easy",
@@ -1674,7 +1674,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 125,
+          "loc": 108,
           "path": "Solved/GoldbachsConjecture.java",
           "solved": true
         }
@@ -1685,7 +1685,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 125,
+      "lines_of_code": 108,
       "slug": "goldbach2",
       "solved": true,
       "tier": "Easy",
@@ -1695,7 +1695,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 21,
+          "loc": 20,
           "path": "Solved/HangingOutOnTheTerrace.java",
           "solved": true
         }
@@ -1706,7 +1706,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 21,
+      "lines_of_code": 20,
       "slug": "hangingoutontheterrace",
       "solved": true
     },
@@ -1715,7 +1715,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 66,
+          "loc": 58,
           "path": "Solved/HappyHappyPrimePrime.java",
           "solved": true
         }
@@ -1726,7 +1726,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 66,
+      "lines_of_code": 58,
       "slug": "happyprime",
       "solved": true,
       "tier": "Easy",
@@ -1737,7 +1737,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 38,
+          "loc": 36,
           "path": "Solved/HayPoints.java",
           "solved": true
         }
@@ -1748,7 +1748,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 38,
+      "lines_of_code": 36,
       "slug": "haypoints",
       "solved": true,
       "tier": "Easy",
@@ -1759,7 +1759,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 20,
+          "loc": 15,
           "path": "Solved/headguard.py",
           "solved": true
         }
@@ -1770,7 +1770,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 20,
+      "lines_of_code": 15,
       "slug": "headguard",
       "solved": true,
       "tier": "Easy",
@@ -1782,7 +1782,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 19,
+          "loc": 16,
           "path": "Solved/Homework.java",
           "solved": true
         }
@@ -1793,7 +1793,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 19,
+      "lines_of_code": 16,
       "slug": "heimavinna",
       "solved": true,
       "tier": "Easy",
@@ -1804,7 +1804,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 32,
+          "loc": 27,
           "path": "Solved/Heliocentric.java",
           "solved": true
         }
@@ -1815,7 +1815,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 32,
+      "lines_of_code": 27,
       "slug": "heliocentric",
       "solved": true,
       "tier": "Easy",
@@ -1845,7 +1845,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 159,
+          "loc": 136,
           "path": "Solved/HelpMeWithTheGame.java",
           "solved": true
         }
@@ -1856,7 +1856,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 159,
+      "lines_of_code": 136,
       "slug": "helpme",
       "solved": true,
       "tier": "Easy",
@@ -1889,7 +1889,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 32,
+          "loc": 28,
           "path": "Solved/HonorThyAxianParent.java",
           "solved": true
         }
@@ -1900,7 +1900,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 32,
+      "lines_of_code": 28,
       "slug": "honorthyaxianparent",
       "solved": true
     },
@@ -1909,7 +1909,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 26,
+          "loc": 22,
           "path": "Solved/HotHike.java",
           "solved": true
         }
@@ -1920,7 +1920,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 26,
+      "lines_of_code": 22,
       "slug": "hothike",
       "solved": true,
       "tier": "Easy",
@@ -1931,7 +1931,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 43,
+          "loc": 42,
           "path": "Solved/HuntTheWumpus.java",
           "solved": true
         }
@@ -1942,7 +1942,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 43,
+      "lines_of_code": 42,
       "slug": "huntthewumpus",
       "solved": true,
       "tier": "Easy",
@@ -1952,7 +1952,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 49,
+          "loc": 45,
           "path": "Solved/ICPCTutorial.java",
           "solved": true
         }
@@ -1963,7 +1963,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 49,
+      "lines_of_code": 45,
       "slug": "icpctutorial",
       "solved": true
     },
@@ -1972,7 +1972,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 22,
+          "loc": 16,
           "path": "Solved/illuminatispotti.py",
           "solved": true
         }
@@ -1983,7 +1983,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 22,
+      "lines_of_code": 16,
       "slug": "illuminatispotti",
       "solved": true,
       "tier": "Easy",
@@ -2016,7 +2016,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 10,
+          "loc": 9,
           "path": "Solved/isyavowel.py",
           "solved": true
         }
@@ -2027,7 +2027,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 10,
+      "lines_of_code": 9,
       "slug": "isyavowel",
       "solved": true,
       "tier": "Easy",
@@ -2037,7 +2037,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 14,
+          "loc": 13,
           "path": "Solved/JackOLantern.java",
           "solved": true
         }
@@ -2048,7 +2048,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 14,
+      "lines_of_code": 13,
       "slug": "jackolantern",
       "solved": true
     },
@@ -2057,7 +2057,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 57,
+          "loc": 51,
           "path": "Solved/Jamboree.java",
           "solved": true
         }
@@ -2068,7 +2068,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 57,
+      "lines_of_code": 51,
       "slug": "jamboree",
       "solved": true,
       "tier": "Easy",
@@ -2079,7 +2079,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 36,
+          "loc": 33,
           "path": "Solved/JollyJumpers.java",
           "solved": true
         }
@@ -2090,7 +2090,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 36,
+      "lines_of_code": 33,
       "slug": "jollyjumpers",
       "solved": true,
       "tier": "Easy",
@@ -2101,7 +2101,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 19,
+          "loc": 18,
           "path": "Solved/Kafkaesque.java",
           "solved": true
         }
@@ -2112,7 +2112,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 19,
+      "lines_of_code": 18,
       "slug": "kafkaesque",
       "solved": true,
       "tier": "Easy",
@@ -2167,7 +2167,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 19,
+          "loc": 14,
           "path": "Solved/LongestPrimeSum.py",
           "solved": true
         }
@@ -2178,7 +2178,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 19,
+      "lines_of_code": 14,
       "slug": "longestprimesum",
       "solved": true,
       "tier": "Easy",
@@ -2189,7 +2189,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 10,
+          "loc": 8,
           "path": "Solved/lost_lineup.py",
           "solved": true
         }
@@ -2200,7 +2200,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 10,
+      "lines_of_code": 8,
       "slug": "lostlineup",
       "solved": true,
       "tier": "Easy",
@@ -2210,7 +2210,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 43,
+          "loc": 39,
           "path": "Solved/LuhnsChecksum.java",
           "solved": true
         }
@@ -2221,7 +2221,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 43,
+      "lines_of_code": 39,
       "slug": "luhnschecksum",
       "solved": true
     },
@@ -2230,7 +2230,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 15,
+          "loc": 13,
           "path": "Solved/MagicTrick.java",
           "solved": true
         }
@@ -2241,7 +2241,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 15,
+      "lines_of_code": 13,
       "slug": "magictrick",
       "solved": true,
       "tier": "Easy",
@@ -2331,7 +2331,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 32,
+          "loc": 29,
           "path": "Solved/MinimumScalarProduct.java",
           "solved": true
         }
@@ -2342,7 +2342,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 32,
+      "lines_of_code": 29,
       "slug": "minimumscalar",
       "solved": true,
       "tier": "Easy",
@@ -2353,7 +2353,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 46,
+          "loc": 40,
           "path": "Solved/MissingGnomes.java",
           "solved": true
         }
@@ -2364,7 +2364,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 46,
+      "lines_of_code": 40,
       "slug": "missinggnomes",
       "solved": true,
       "tier": "Medium",
@@ -2374,7 +2374,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 111,
+          "loc": 103,
           "path": "Solved/ModifiedGrayCodes.java",
           "solved": true
         }
@@ -2385,7 +2385,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 111,
+      "lines_of_code": 103,
       "slug": "modifiedgraycodes",
       "solved": true
     },
@@ -2395,7 +2395,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 17,
+          "loc": 15,
           "path": "Solved/Monopoly.java",
           "solved": true
         }
@@ -2406,7 +2406,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 17,
+      "lines_of_code": 15,
       "slug": "monopol",
       "solved": true,
       "tier": "Easy",
@@ -2439,7 +2439,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 19,
+          "loc": 18,
           "path": "Solved/Mult.java",
           "solved": true
         }
@@ -2450,7 +2450,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 19,
+      "lines_of_code": 18,
       "slug": "mult",
       "solved": true,
       "tier": "Easy",
@@ -2461,7 +2461,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 39,
+          "loc": 36,
           "path": "Solved/MumbleRap.java",
           "solved": true
         }
@@ -2472,7 +2472,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 39,
+      "lines_of_code": 36,
       "slug": "mumblerap",
       "solved": true,
       "tier": "Easy",
@@ -2483,7 +2483,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 117,
+          "loc": 97,
           "path": "Solved/NotAmused.java",
           "solved": true
         }
@@ -2494,7 +2494,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 117,
+      "lines_of_code": 97,
       "slug": "notamused",
       "solved": true,
       "tier": "Easy",
@@ -2505,7 +2505,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 28,
+          "loc": 24,
           "path": "Solved/NoThanks.java",
           "solved": true
         }
@@ -2516,7 +2516,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 28,
+      "lines_of_code": 24,
       "slug": "nothanks",
       "solved": true,
       "tier": "Easy",
@@ -2549,7 +2549,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 8,
+          "loc": 7,
           "path": "Solved/oddities.py",
           "solved": true
         }
@@ -2560,7 +2560,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 8,
+      "lines_of_code": 7,
       "slug": "oddities",
       "solved": true,
       "tier": "Easy",
@@ -2577,7 +2577,7 @@
         },
         {
           "language": "Python",
-          "loc": 43,
+          "loc": 36,
           "path": "Solved/Okvir.py",
           "solved": true
         }
@@ -2589,7 +2589,7 @@
       "language_file_counts": {
         "Python": 2
       },
-      "lines_of_code": 43,
+      "lines_of_code": 36,
       "slug": "okvir",
       "solved": true,
       "tier": "Easy",
@@ -2599,7 +2599,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 22,
+          "loc": 21,
           "path": "Solved/OneChickenPerPerson.java",
           "solved": true
         }
@@ -2610,7 +2610,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 22,
+      "lines_of_code": 21,
       "slug": "onechickenperperson",
       "solved": true
     },
@@ -2619,7 +2619,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 12,
+          "loc": 8,
           "path": "Solved/overdraft.py",
           "solved": true
         }
@@ -2630,7 +2630,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 12,
+      "lines_of_code": 8,
       "slug": "overdraft",
       "solved": true,
       "tier": "Easy",
@@ -2646,7 +2646,7 @@
         },
         {
           "language": "Java",
-          "loc": 46,
+          "loc": 36,
           "path": "Solved/ParadoxWithAverages.java",
           "solved": true
         }
@@ -2658,7 +2658,7 @@
       "language_file_counts": {
         "Java": 2
       },
-      "lines_of_code": 46,
+      "lines_of_code": 36,
       "slug": "paradoxwithaverages",
       "solved": true
     },
@@ -2711,7 +2711,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 32,
+          "loc": 27,
           "path": "Solved/Peragrams.java",
           "solved": true
         }
@@ -2722,7 +2722,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 32,
+      "lines_of_code": 27,
       "slug": "peragrams",
       "solved": true,
       "tier": "Easy",
@@ -2733,7 +2733,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 24,
+          "loc": 21,
           "path": "Solved/Pet.java",
           "solved": true
         }
@@ -2744,7 +2744,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 24,
+      "lines_of_code": 21,
       "slug": "pet",
       "solved": true,
       "tier": "Easy",
@@ -2755,7 +2755,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 46,
+          "loc": 43,
           "path": "Solved/PigLatin.java",
           "solved": true
         }
@@ -2766,7 +2766,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 46,
+      "lines_of_code": 43,
       "slug": "piglatin",
       "solved": true,
       "tier": "Easy",
@@ -2776,7 +2776,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 5,
+          "loc": 4,
           "path": "Solved/pizza_crust.py",
           "solved": true
         }
@@ -2787,7 +2787,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 5,
+      "lines_of_code": 4,
       "slug": "pizzacrust",
       "solved": true
     },
@@ -2795,7 +2795,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 92,
+          "loc": 74,
           "path": "Solved/Pizzastengur.java",
           "solved": true
         }
@@ -2806,7 +2806,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 92,
+      "lines_of_code": 74,
       "slug": "pizzastengur",
       "solved": true
     },
@@ -2836,7 +2836,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 25,
+          "loc": 22,
           "path": "Solved/Plank.java",
           "solved": true
         }
@@ -2847,7 +2847,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 25,
+      "lines_of_code": 22,
       "slug": "plank",
       "solved": true
     },
@@ -2855,7 +2855,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 108,
+          "loc": 94,
           "path": "Solved/PopularVote.java",
           "solved": true
         }
@@ -2866,7 +2866,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 108,
+      "lines_of_code": 94,
       "slug": "popularvote",
       "solved": true
     },
@@ -2875,7 +2875,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 13,
+          "loc": 12,
           "path": "Solved/pot.py",
           "solved": true
         }
@@ -2886,7 +2886,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 13,
+      "lines_of_code": 12,
       "slug": "pot",
       "solved": true,
       "tier": "Easy",
@@ -2919,7 +2919,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 141,
+          "loc": 118,
           "path": "Solved/Prerequisites.java",
           "solved": true
         }
@@ -2930,7 +2930,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 141,
+      "lines_of_code": 118,
       "slug": "prerequisites",
       "solved": true,
       "tier": "Easy",
@@ -2941,7 +2941,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 132,
+          "loc": 116,
           "path": "Solved/PrimePath.java",
           "solved": true
         }
@@ -2952,7 +2952,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 132,
+      "lines_of_code": 116,
       "slug": "primepath",
       "solved": true,
       "tier": "Easy",
@@ -2962,7 +2962,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 51,
+          "loc": 48,
           "path": "Solved/Printer.java",
           "solved": true
         }
@@ -2973,7 +2973,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 51,
+      "lines_of_code": 48,
       "slug": "printer",
       "solved": true
     },
@@ -2982,7 +2982,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 93,
+          "loc": 77,
           "path": "Solved/ProblemClassification.java",
           "solved": true
         }
@@ -2993,7 +2993,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 93,
+      "lines_of_code": 77,
       "slug": "problemclassification",
       "solved": true,
       "tier": "Easy",
@@ -3003,7 +3003,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 27,
+          "loc": 21,
           "path": "Solved/Problems.java",
           "solved": true
         }
@@ -3014,7 +3014,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 27,
+      "lines_of_code": 21,
       "slug": "problems",
       "solved": true
     },
@@ -3023,7 +3023,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 111,
+          "loc": 104,
           "path": "Solved/Prozor.java",
           "solved": true
         }
@@ -3034,7 +3034,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 111,
+      "lines_of_code": 104,
       "slug": "prozor",
       "solved": true,
       "tier": "Easy",
@@ -3068,7 +3068,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 11,
+          "loc": 10,
           "path": "Solved/quadrant_selection.py",
           "solved": true
         }
@@ -3079,7 +3079,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 11,
+      "lines_of_code": 10,
       "slug": "quadrant",
       "solved": true,
       "tier": "Easy",
@@ -3090,7 +3090,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 20,
+          "loc": 17,
           "path": "Solved/QuiteAProblem.java",
           "solved": true
         }
@@ -3101,7 +3101,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 20,
+      "lines_of_code": 17,
       "slug": "quiteaproblem",
       "solved": true,
       "tier": "Easy",
@@ -3133,7 +3133,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 81,
+          "loc": 68,
           "path": "Solved/RadioCommercials.java",
           "solved": true
         }
@@ -3144,7 +3144,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 81,
+      "lines_of_code": 68,
       "slug": "radiocommercials",
       "solved": true
     },
@@ -3165,7 +3165,7 @@
         },
         {
           "language": "Java",
-          "loc": 34,
+          "loc": 27,
           "path": "Solved/RaggedRight.java",
           "solved": true
         }
@@ -3179,7 +3179,7 @@
         "Java": 2,
         "Python": 1
       },
-      "lines_of_code": 34,
+      "lines_of_code": 27,
       "slug": "raggedright",
       "solved": true,
       "tier": "Easy",
@@ -3191,7 +3191,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 11,
+          "loc": 9,
           "path": "Solved/rating.py",
           "solved": true
         }
@@ -3202,7 +3202,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 11,
+      "lines_of_code": 9,
       "slug": "ratingproblems",
       "solved": true,
       "tier": "Easy",
@@ -3213,7 +3213,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 33,
+          "loc": 32,
           "path": "Solved/Recount.java",
           "solved": true
         }
@@ -3224,7 +3224,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 33,
+      "lines_of_code": 32,
       "slug": "recount",
       "solved": true,
       "tier": "Easy",
@@ -3254,7 +3254,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 36,
+          "loc": 33,
           "path": "Solved/RestaurantOpening.java",
           "solved": true
         }
@@ -3265,7 +3265,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 36,
+      "lines_of_code": 33,
       "slug": "restaurantopening",
       "solved": true,
       "tier": "Easy",
@@ -3275,7 +3275,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 14,
+          "loc": 8,
           "path": "Solved/reverse.py",
           "solved": true
         }
@@ -3286,7 +3286,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 14,
+      "lines_of_code": 8,
       "slug": "reverse",
       "solved": true
     },
@@ -3295,7 +3295,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 21,
+          "loc": 17,
           "path": "Solved/rise_and_fall.py",
           "solved": true
         }
@@ -3306,7 +3306,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 21,
+      "lines_of_code": 17,
       "slug": "riseandfall",
       "solved": true,
       "tier": "Medium",
@@ -3339,7 +3339,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 90,
+          "loc": 72,
           "path": "Solved/RollCall.java",
           "solved": true
         }
@@ -3350,7 +3350,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 90,
+      "lines_of_code": 72,
       "slug": "rollcall",
       "solved": true,
       "tier": "Easy",
@@ -3380,7 +3380,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 93,
+          "loc": 78,
           "path": "Solved/SailingFriends.java",
           "solved": true
         }
@@ -3391,7 +3391,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 93,
+      "lines_of_code": 78,
       "slug": "sailingfriends",
       "solved": true,
       "tier": "Easy",
@@ -3402,7 +3402,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 16,
+          "loc": 12,
           "path": "Solved/ScalingRecipe.java",
           "solved": true
         }
@@ -3413,7 +3413,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 16,
+      "lines_of_code": 12,
       "slug": "scalingrecipe",
       "solved": true,
       "tier": "Easy",
@@ -3424,7 +3424,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 56,
+          "loc": 54,
           "path": "Solved/SecretMessage.java",
           "solved": true
         }
@@ -3435,7 +3435,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 56,
+      "lines_of_code": 54,
       "slug": "secretmessage",
       "solved": true,
       "tier": "Easy",
@@ -3446,7 +3446,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 42,
+          "loc": 41,
           "path": "Solved/SecureDoors.java",
           "solved": true
         }
@@ -3457,7 +3457,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 42,
+      "lines_of_code": 41,
       "slug": "securedoors",
       "solved": true,
       "tier": "Easy",
@@ -3496,7 +3496,7 @@
         },
         {
           "language": "Python",
-          "loc": 16,
+          "loc": 15,
           "path": "Solved/shiritori.py",
           "solved": true
         }
@@ -3509,7 +3509,7 @@
         "Java": 1,
         "Python": 1
       },
-      "lines_of_code": 41,
+      "lines_of_code": 40,
       "slug": "shiritori",
       "solved": true,
       "tier": "Easy",
@@ -3520,7 +3520,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 36,
+          "loc": 32,
           "path": "Solved/ShoppingList.java",
           "solved": true
         }
@@ -3531,7 +3531,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 36,
+      "lines_of_code": 32,
       "slug": "shoppinglist",
       "solved": true,
       "tier": "Easy",
@@ -3542,7 +3542,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 32,
+          "loc": 27,
           "path": "Solved/Sibice.java",
           "solved": true
         }
@@ -3553,7 +3553,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 32,
+      "lines_of_code": 27,
       "slug": "sibice",
       "solved": true,
       "tier": "Easy",
@@ -3564,7 +3564,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 37,
+          "loc": 31,
           "path": "Solved/Simone.java",
           "solved": true
         }
@@ -3575,7 +3575,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 37,
+      "lines_of_code": 31,
       "slug": "simone",
       "solved": true,
       "tier": "Easy",
@@ -3586,7 +3586,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 61,
+          "loc": 50,
           "path": "Solved/simple_addition.py",
           "solved": true
         }
@@ -3597,7 +3597,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 61,
+      "lines_of_code": 50,
       "slug": "simpleaddition",
       "solved": true,
       "tier": "Medium",
@@ -3630,7 +3630,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 40,
+          "loc": 32,
           "path": "Solved/skyislands.py",
           "solved": true
         }
@@ -3641,7 +3641,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 40,
+      "lines_of_code": 32,
       "slug": "skyislands",
       "solved": true,
       "tier": "Easy",
@@ -3652,7 +3652,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 15,
+          "loc": 11,
           "path": "Solved/Slatkisi.java",
           "solved": true
         }
@@ -3663,7 +3663,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 15,
+      "lines_of_code": 11,
       "slug": "slatkisi",
       "solved": true,
       "tier": "Easy",
@@ -3674,13 +3674,13 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 19,
+          "loc": 17,
           "path": "Solved/SMIL.java",
           "solved": true
         },
         {
           "language": "Python",
-          "loc": 10,
+          "loc": 9,
           "path": "Solved/smil.py",
           "solved": true
         }
@@ -3693,7 +3693,7 @@
         "Java": 1,
         "Python": 1
       },
-      "lines_of_code": 29,
+      "lines_of_code": 26,
       "slug": "smil",
       "solved": true,
       "tier": "Easy",
@@ -3704,7 +3704,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 14,
+          "loc": 11,
           "path": "Solved/sodaslurper.py",
           "solved": true
         }
@@ -3715,7 +3715,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 14,
+      "lines_of_code": 11,
       "slug": "sodaslurper",
       "solved": true,
       "tier": "Easy",
@@ -3726,7 +3726,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 28,
+          "loc": 25,
           "path": "Solved/SomeSum.java",
           "solved": true
         }
@@ -3737,7 +3737,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 28,
+      "lines_of_code": 25,
       "slug": "somesum",
       "solved": true,
       "tier": "Easy",
@@ -3748,7 +3748,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 28,
+          "loc": 22,
           "path": "Solved/SpeedLimit.java",
           "solved": true
         }
@@ -3759,7 +3759,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 28,
+      "lines_of_code": 22,
       "slug": "speedlimit",
       "solved": true,
       "tier": "Easy",
@@ -3770,7 +3770,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 28,
+          "loc": 26,
           "path": "Solved/StackingCups.java",
           "solved": true
         }
@@ -3781,7 +3781,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 28,
+      "lines_of_code": 26,
       "slug": "stackingcups",
       "solved": true,
       "tier": "Medium",
@@ -3792,7 +3792,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 26,
+          "loc": 25,
           "path": "Solved/Stafur.java",
           "solved": true
         }
@@ -3803,7 +3803,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 26,
+      "lines_of_code": 25,
       "slug": "stafur",
       "solved": true,
       "tier": "Easy",
@@ -3814,7 +3814,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 24,
+          "loc": 21,
           "path": "Solved/Statistics.java",
           "solved": true
         }
@@ -3825,7 +3825,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 24,
+      "lines_of_code": 21,
       "slug": "statistics",
       "solved": true,
       "tier": "Easy",
@@ -3836,7 +3836,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 24,
+          "loc": 23,
           "path": "Solved/StreetsAhead.java",
           "solved": true
         }
@@ -3847,7 +3847,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 24,
+      "lines_of_code": 23,
       "slug": "streetsahead",
       "solved": true,
       "tier": "Easy",
@@ -3858,7 +3858,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 31,
+          "loc": 25,
           "path": "Solved/SummerTrip.java",
           "solved": true
         }
@@ -3869,7 +3869,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 31,
+      "lines_of_code": 25,
       "slug": "summertrip",
       "solved": true,
       "tier": "Medium",
@@ -3880,7 +3880,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 20,
+          "loc": 19,
           "path": "Solved/SunAndMoon.java",
           "solved": true
         }
@@ -3891,7 +3891,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 20,
+      "lines_of_code": 19,
       "slug": "sunandmoon",
       "solved": true,
       "tier": "Easy",
@@ -3902,7 +3902,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 93,
+          "loc": 88,
           "path": "Solved/T9Spelling.java",
           "solved": true
         }
@@ -3913,7 +3913,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 93,
+      "lines_of_code": 88,
       "slug": "t9spelling",
       "solved": true,
       "tier": "Easy",
@@ -3923,7 +3923,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 31,
+          "loc": 29,
           "path": "Solved/Tag.java",
           "solved": true
         }
@@ -3934,7 +3934,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 31,
+      "lines_of_code": 29,
       "slug": "tag",
       "solved": true
     },
@@ -3943,7 +3943,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 56,
+          "loc": 49,
           "path": "Solved/tgif.py",
           "solved": true
         }
@@ -3954,7 +3954,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 56,
+      "lines_of_code": 49,
       "slug": "tgif",
       "solved": true,
       "tier": "Medium",
@@ -3965,7 +3965,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 144,
+          "loc": 128,
           "path": "Solved/TheGrandAdventure.java",
           "solved": true
         }
@@ -3976,7 +3976,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 144,
+      "lines_of_code": 128,
       "slug": "thegrandadventure",
       "solved": true,
       "tier": "Easy",
@@ -4009,7 +4009,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 84,
+          "loc": 80,
           "path": "Solved/TitleCost.java",
           "solved": true
         }
@@ -4020,7 +4020,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 84,
+      "lines_of_code": 80,
       "slug": "titlecost",
       "solved": true,
       "tier": "Easy",
@@ -4031,7 +4031,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 13,
+          "loc": 12,
           "path": "Solved/TournamentSeeding.java",
           "solved": true
         }
@@ -4042,7 +4042,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 13,
+      "lines_of_code": 12,
       "slug": "tournamentseeding",
       "solved": true,
       "tier": "Medium",
@@ -4052,7 +4052,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 66,
+          "loc": 46,
           "path": "Solved/triangle_trilemma.py",
           "solved": true
         }
@@ -4063,7 +4063,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 66,
+      "lines_of_code": 46,
       "slug": "triangletrilemma",
       "solved": true
     },
@@ -4090,7 +4090,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 20,
+          "loc": 18,
           "path": "Solved/TurnItUp.java",
           "solved": true
         }
@@ -4101,7 +4101,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 20,
+      "lines_of_code": 18,
       "slug": "turnitup",
       "solved": true
     },
@@ -4110,7 +4110,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 16,
+          "loc": 13,
           "path": "Solved/UllenDullenDoff.java",
           "solved": true
         }
@@ -4121,7 +4121,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 16,
+      "lines_of_code": 13,
       "slug": "ullendullendoff",
       "solved": true,
       "tier": "Easy",
@@ -4132,7 +4132,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 11,
+          "loc": 7,
           "path": "Solved/umferd.py",
           "solved": true
         }
@@ -4143,7 +4143,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 11,
+      "lines_of_code": 7,
       "slug": "umferd",
       "solved": true,
       "tier": "Easy",
@@ -4154,7 +4154,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 76,
+          "loc": 74,
           "path": "Solved/UTF8.java",
           "solved": true
         }
@@ -4165,7 +4165,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 76,
+      "lines_of_code": 74,
       "slug": "utf8",
       "solved": true,
       "tier": "Easy",
@@ -4176,7 +4176,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 33,
+          "loc": 26,
           "path": "Solved/Vacuumba.java",
           "solved": true
         }
@@ -4187,7 +4187,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 33,
+      "lines_of_code": 26,
       "slug": "vacuumba",
       "solved": true,
       "tier": "Easy",
@@ -4198,7 +4198,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 147,
+          "loc": 132,
           "path": "Solved/VariableArithmetic.java",
           "solved": true
         }
@@ -4209,7 +4209,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 147,
+      "lines_of_code": 132,
       "slug": "variablearithmetic",
       "solved": true,
       "tier": "Easy",
@@ -4240,7 +4240,7 @@
       "file_entries": [
         {
           "language": "Python",
-          "loc": 28,
+          "loc": 24,
           "path": "Solved/woes.py",
           "solved": true
         }
@@ -4251,7 +4251,7 @@
       "language_file_counts": {
         "Python": 1
       },
-      "lines_of_code": 28,
+      "lines_of_code": 24,
       "slug": "wertyu",
       "solved": true,
       "tier": "Easy",
@@ -4262,7 +4262,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 32,
+          "loc": 26,
           "path": "Solved/WhatDoesTheFoxSay.java",
           "solved": true
         }
@@ -4273,7 +4273,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 32,
+      "lines_of_code": 26,
       "slug": "whatdoesthefoxsay",
       "solved": true,
       "tier": "Easy",
@@ -4284,7 +4284,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 63,
+          "loc": 57,
           "path": "Solved/WhoGoesThere.java",
           "solved": true
         }
@@ -4295,7 +4295,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 63,
+      "lines_of_code": 57,
       "slug": "whogoesthere",
       "solved": true,
       "tier": "Medium",
@@ -4306,7 +4306,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 50,
+          "loc": 46,
           "path": "Solved/WhoWins.java",
           "solved": true
         }
@@ -4317,7 +4317,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 50,
+      "lines_of_code": 46,
       "slug": "whowins",
       "solved": true,
       "tier": "Easy",
@@ -4328,7 +4328,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 43,
+          "loc": 35,
           "path": "Solved/WoodCutting.java",
           "solved": true
         }
@@ -4339,7 +4339,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 43,
+      "lines_of_code": 35,
       "slug": "woodcutting",
       "solved": true,
       "tier": "Easy",
@@ -4350,7 +4350,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 107,
+          "loc": 91,
           "path": "Solved/AssigningWorkstations.java",
           "solved": true
         }
@@ -4361,7 +4361,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 107,
+      "lines_of_code": 91,
       "slug": "workstations",
       "solved": true,
       "tier": "Easy",
@@ -4372,7 +4372,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 43,
+          "loc": 38,
           "path": "Solved/Zamka.java",
           "solved": true
         }
@@ -4383,7 +4383,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 43,
+      "lines_of_code": 38,
       "slug": "zamka",
       "solved": true,
       "tier": "Easy",
@@ -4394,7 +4394,7 @@
       "file_entries": [
         {
           "language": "Java",
-          "loc": 107,
+          "loc": 91,
           "path": "Solved/Zoo.java",
           "solved": true
         }
@@ -4405,7 +4405,7 @@
       "language_file_counts": {
         "Java": 1
       },
-      "lines_of_code": 107,
+      "lines_of_code": 91,
       "slug": "zoo",
       "solved": true,
       "tier": "Easy",
@@ -4439,7 +4439,7 @@
       "Java": 77.7,
       "Python": 22.3
     },
-    "lines_of_code": 8010,
+    "lines_of_code": 7031,
     "solved_count": 179,
     "total_solved_files": 184,
     "verified_solved_count": 143

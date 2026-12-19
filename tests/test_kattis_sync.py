@@ -2,6 +2,7 @@ import json
 import re
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest.mock import patch
 
@@ -183,7 +184,8 @@ class SyncTests(unittest.TestCase):
             self.assertIn('media="(prefers-color-scheme: light)"', generated["README.md"])
             self.assertIn("heimavinna", generated["README.md"])
             self.assertIn("monopol", generated["README.md"])
-            self.assertIn("Queued", generated["README.md"])
+            self.assertIn("Biased Standings", generated["README.md"])
+            self.assertIn("**5.7**", generated["README.md"])
             self.assertRegex(generated["README.md"], r"\|\s*\*\*[0-9]+(?:\.[0-9]+)?\*\*\s*\|")
             self.assertIn("[`", generated["README.md"])
 
@@ -202,6 +204,7 @@ class SyncTests(unittest.TestCase):
                 self.assertIn("kattis", value.lower())
                 self.assertIn('.sans { font-family: -apple-system', value)
                 self.assertIn('.num { font-family: -apple-system', value)
+                ET.fromstring(value)
                 for match in re.finditer(r"<text\\b[^>]*\\bx=\"([0-9.]+)\"", value):
                     x = float(match.group(1))
                     self.assertLessEqual(x, 840.0, f"text x overflow in {svg_name}: {x}")
@@ -210,6 +213,38 @@ class SyncTests(unittest.TestCase):
             self.assertIn('clipPath id="card-clip-dark"', generated["assets/kattis-hero-dark.svg"])
             self.assertIn('transform="translate(566, 9)"', generated["assets/kattis-hero-light.svg"])
             self.assertIn('x="356" y="13" text-anchor="end"', generated["assets/kattis-rankings-light.svg"])
+
+    def test_apply_readme_block_preserves_surrounding_content(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            readme = root / "README.md"
+            readme.write_text(
+                "# Existing Header\n\n"
+                "before\n"
+                "<!-- KATTIS:START -->\n"
+                "old generated content\n"
+                "<!-- KATTIS:END -->\n"
+                "after\n"
+            )
+
+            patched = sync.apply_readme_block("new generated content\n", readme)
+
+            self.assertIn("# Existing Header", patched)
+            self.assertIn("before", patched)
+            self.assertIn("after", patched)
+            self.assertIn("new generated content", patched)
+            self.assertNotIn("old generated content", patched)
+
+    def test_scan_counts_only_nonblank_lines(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            (root / "Solved").mkdir()
+            (root / "Not_Solved_Backlog").mkdir()
+            (root / "Solved" / "Sample.java").write_text("line1\n\n  \nline2\n")
+
+            rows = sync.scan(root=root, overrides=sync.DEFAULT_SLUG_OVERRIDES)
+            self.assertEqual(rows["sample"]["lines_of_code"], 2)
+            self.assertEqual(rows["sample"]["file_entries"][0]["loc"], 2)
 
 
 if __name__ == "__main__":

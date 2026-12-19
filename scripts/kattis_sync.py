@@ -96,7 +96,8 @@ def format_date_pacific():
     return f"{now:%b} {now.day}, {now:%Y}"
 
 
-def load_slug_overrides(path=SLUG_OVERRIDES_FILE):
+def load_slug_overrides(path=None):
+    path = SLUG_OVERRIDES_FILE if path is None else path
     if path.exists():
         loaded = json.loads(path.read_text())
         merged = dict(DEFAULT_SLUG_OVERRIDES)
@@ -231,7 +232,8 @@ def fetch_live_profile():
     }
 
 
-def scan(root=ROOT, overrides=None):
+def scan(root=None, overrides=None):
+    root = ROOT if root is None else root
     overrides = overrides or DEFAULT_SLUG_OVERRIDES
     problems = {}
     for folder, solved in (("Solved", True), ("Not_Solved_Backlog", False)):
@@ -242,7 +244,11 @@ def scan(root=ROOT, overrides=None):
             slug = slugify(path.stem, overrides)
             language = EXTENSIONS[path.suffix.lower()]
             relative = f"{folder}/{path.relative_to(root / folder)}"
-            loc = len(path.read_text(errors="replace").splitlines()) if solved else 0
+            loc = (
+                sum(1 for line in path.read_text(errors="replace").splitlines() if line.strip())
+                if solved
+                else 0
+            )
 
             row = problems.setdefault(
                 slug,
@@ -276,7 +282,8 @@ def scan(root=ROOT, overrides=None):
     return problems
 
 
-def load_cached_data(path=DATA):
+def load_cached_data(path=None):
+    path = DATA if path is None else path
     if not path.exists():
         return {}
     return json.loads(path.read_text())
@@ -371,7 +378,7 @@ def generate(offline=False):
             print(f"Profile sync unavailable: {error}", file=sys.stderr)
 
     overrides = load_slug_overrides()
-    scanned = scan(ROOT, overrides)
+    scanned = scan(overrides=overrides)
     problems = []
     for row in scanned.values():
         enriched = enrich_problem(row, cached_problems.get(row["slug"], {}), offline)
@@ -397,7 +404,8 @@ def escape_xml(value):
     return html.escape(str(value), quote=True)
 
 
-def load_logo_data_uri(path=LOGO_PATH):
+def load_logo_data_uri(path=None):
+    path = LOGO_PATH if path is None else path
     payload = base64.b64encode(path.read_bytes()).decode("ascii")
     return f"data:image/png;base64,{payload}"
 
@@ -616,8 +624,8 @@ def create_rankings_svg(data, dark):
         bar_rows_svg.append(
             f'<g transform="translate(0, {y})">'
             f'<circle cx="4" cy="9" r="3.5" fill="{color}" />'
-            f'<text x="16" y="13" class="sans" font-size="13" font-weight="500" fill="{colors["primary"]}">{label}</text>'
-            f'<text x="{range_x}" y="13" class="sans" font-size="11" fill="{colors["muted"]}">{range_text}</text>'
+            f'<text x="16" y="13" class="sans" font-size="13" font-weight="500" fill="{colors["primary"]}">{escape_xml(label)}</text>'
+            f'<text x="{range_x}" y="13" class="sans" font-size="11" fill="{colors["muted"]}">{escape_xml(range_text)}</text>'
             f'<rect x="134" y="6" width="136" height="6" rx="3" fill="{colors["divider"]}" />'
             f'<rect x="134" y="6" width="{fill_width:.3f}" height="6" rx="3" fill="{color}" />'
             f'<text x="356" y="13" text-anchor="end" class="num" font-size="13" font-weight="600" fill="{colors["primary"]}">{count} <tspan font-size="11" font-weight="400" fill="{colors["muted"]}">({pct:.1f}%)</tspan></text>'
@@ -816,8 +824,17 @@ def render_readme_block(data):
     return "\n".join(lines).strip() + "\n"
 
 
-def apply_readme_block(block):
+def apply_readme_block(block, readme_path=None):
+    readme_path = README if readme_path is None else readme_path
     replacement = f"{README_START}\n{block}{README_END}"
+    if readme_path.exists():
+        existing = readme_path.read_text()
+        start = existing.find(README_START)
+        end = existing.find(README_END)
+        if start != -1 and end != -1 and end >= start:
+            tail_index = end + len(README_END)
+            rebuilt = f"{existing[:start]}{replacement}{existing[tail_index:]}"
+            return rebuilt if rebuilt.endswith("\n") else f"{rebuilt}\n"
     return f"{replacement}\n"
 
 

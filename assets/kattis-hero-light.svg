@@ -69,6 +69,6 @@
     <circle cx="138" cy="22" r="4" fill="#355591" />
     <text x="148" y="26" class="sans" font-size="12" fill="#59636E">Python: 41 (22.3%)</text>
 
-    <text x="776" y="26" text-anchor="end" class="sans" font-size="12" fill="#59636E">8,010 LOC  &#x00B7;  5 Dual-Language Solutions</text>
+    <text x="776" y="26" text-anchor="end" class="sans" font-size="12" fill="#59636E">7,031 LOC  &#x00B7;  5 Dual-Language Solutions</text>
   </g>
 </svg>
