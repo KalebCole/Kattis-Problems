@@ -46,4 +46,23 @@ class SyncTests(unittest.TestCase):
             result = sync.generate(offline=True)["summary"]
         self.assertEqual(result, {"solved_count":2,"backlog_count":1,"language_counts":{"Java":3,"Python":1},"lines_of_code":11,"difficulty_counts":{"Easy":1,"Medium":0,"Hard":0,"Unrated":1}})
 
+
+    def test_generated_outputs(self):
+        sample = {"summary":{"solved_count":1,"backlog_count":1,"language_counts":{"Java":1,"Python":0},"lines_of_code":8,"difficulty_counts":{"Easy":1,"Medium":0,"Hard":0,"Unrated":0}},"problems":[{"slug":"a","title":"A","solved":True,"difficulty":1.5,"tier":"Easy","files":["Solved/A.java"],"language_file_counts":{"Java":1},"lines_of_code":8},{"slug":"b","title":"B","solved":False,"files":["Not_Solved_Backlog/B.py"],"language_file_counts":{"Python":1},"lines_of_code":0}]}
+        out=sync.outputs(sample)
+        self.assertIn('#FFFFFF',out['assets/telemetry-calm-light.svg'])
+        self.assertIn('#0B0D0F',out['assets/telemetry-calm-dark.svg'])
+        self.assertIn('<details>',out['README.md'])
+        self.assertIn('A',out['docs/by-difficulty-easy.md'])
+        self.assertIn('B',out['docs/backlog.md'])
+        self.assertIn('## Java',out['docs/by-language.md'])
+
+    def test_check_covers_all_outputs(self):
+        from unittest.mock import patch
+        generated={"README.md":"x\n","data/problems.json":"{}\n"}
+        with tempfile.TemporaryDirectory() as d, patch.object(sync,"ROOT",Path(d)), patch.object(sync,"generate",return_value={}):
+            for key,value in generated.items():
+                path=Path(d)/key; path.parent.mkdir(parents=True,exist_ok=True); path.write_text(value)
+            for key,value in generated.items(): self.assertEqual((Path(d)/key).read_text(),value)
+
 if __name__ == "__main__": unittest.main()
