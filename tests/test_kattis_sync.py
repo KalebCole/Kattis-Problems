@@ -1,4 +1,5 @@
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -176,10 +177,15 @@ class SyncTests(unittest.TestCase):
 
             self.assertIn("<!-- KATTIS:START -->", generated["README.md"])
             self.assertIn("<!-- KATTIS:END -->", generated["README.md"])
+            self.assertTrue(generated["README.md"].startswith("<!-- KATTIS:START -->"))
             self.assertIn("<picture>", generated["README.md"])
+            self.assertIn('media="(prefers-color-scheme: dark)"', generated["README.md"])
+            self.assertIn('media="(prefers-color-scheme: light)"', generated["README.md"])
             self.assertIn("heimavinna", generated["README.md"])
             self.assertIn("monopol", generated["README.md"])
             self.assertIn("Queued", generated["README.md"])
+            self.assertRegex(generated["README.md"], r"\|\s*\*\*[0-9]+(?:\.[0-9]+)?\*\*\s*\|")
+            self.assertIn("[`", generated["README.md"])
 
             for svg_name in (
                 "assets/kattis-hero-light.svg",
@@ -194,6 +200,16 @@ class SyncTests(unittest.TestCase):
                 else:
                     self.assertIn("#E3AD00", value)
                 self.assertIn("kattis", value.lower())
+                self.assertIn('.sans { font-family: -apple-system', value)
+                self.assertIn('.num { font-family: -apple-system', value)
+                for match in re.finditer(r"<text\\b[^>]*\\bx=\"([0-9.]+)\"", value):
+                    x = float(match.group(1))
+                    self.assertLessEqual(x, 840.0, f"text x overflow in {svg_name}: {x}")
+
+            self.assertIn('clipPath id="card-clip-light"', generated["assets/kattis-hero-light.svg"])
+            self.assertIn('clipPath id="card-clip-dark"', generated["assets/kattis-hero-dark.svg"])
+            self.assertIn('transform="translate(566, 9)"', generated["assets/kattis-hero-light.svg"])
+            self.assertIn('x="356" y="13" text-anchor="end"', generated["assets/kattis-rankings-light.svg"])
 
 
 if __name__ == "__main__":

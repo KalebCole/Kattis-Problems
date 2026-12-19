@@ -408,18 +408,21 @@ def create_hero_svg(data, dark):
     date_text = sanitize_text(data.get("last_updated", "Unknown"))
     logo_data_uri = load_logo_data_uri()
 
+    clip_id = "card-clip-dark" if dark else "card-clip-light"
     colors = {
         "accent": "#E3AD00" if dark else "#FFBE00",
         "surface": "#161B22" if dark else "#FFFFFF",
-        "stroke": "#30363D" if dark else "#D0D7DE",
+        "border": "#30363D" if dark else "#D0D7DE",
         "primary": "#F0F6FC" if dark else "#1F2328",
         "secondary": "#8B949E" if dark else "#59636E",
         "muted": "#6E7681" if dark else "#6E7781",
         "divider": "#21262D" if dark else "#EAEEF2",
         "badge_surface": "#21262D" if dark else "#FFF8E1",
         "badge_stroke": "#3B3520" if dark else "#F3DC8B",
+        "pill_surface": "#1C2128" if dark else "#F6F8FA",
+        "pill_stroke": "#30363D" if dark else "#D8DEE4",
         "green": "#3FB950" if dark else "#39A137",
-        "java": "#87ABEE" if dark else "#355591",
+        "java": "#E47F43",
         "python": "#87ABEE" if dark else "#355591",
     }
 
@@ -427,39 +430,105 @@ def create_hero_svg(data, dark):
     python_count = summary["language_counts"].get("Python", 0)
     java_percent = summary["language_percentages"].get("Java", 0.0)
     python_percent = summary["language_percentages"].get("Python", 0.0)
-    language_total = java_count + python_count
+    total_languages = java_count + python_count
 
-    bar_x = 32
-    bar_y = 178
-    bar_w = 776
-    bar_h = 6
-    java_w = (bar_w * java_count / language_total) if language_total else 0
-    python_w = (bar_w * python_count / language_total) if language_total else 0
+    language_bar_width = 776
+    gap = 3 if java_count and python_count else 0
+    fill_width = language_bar_width - gap
+    java_width = (fill_width * java_count / total_languages) if total_languages else 0.0
+    python_width = fill_width - java_width if total_languages else 0.0
 
-    global_rank = f"#{format_number(profile.get('global_rank'))}"
-    wv_rank = f"#{format_number(profile.get('west_virginia_rank'))} of {format_number(profile.get('west_virginia_total'))}"
-    wvu_rank = f"#{format_number(profile.get('wvu_tech_rank'))} of {format_number(profile.get('wvu_tech_total'))}"
-    solved_metric = f"{summary['solved_count']} solved / {summary['total_solved_files']} files in repo"
-    score_metric = format_decimal(profile.get("score"))
-    footer_metric = f"{summary['lines_of_code']:,} LOC  &#x00B7;  {summary['dual_language_count']} Dual-Language Solutions"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="224" viewBox="0 0 840 224">
+  <defs>
+    <clipPath id="{clip_id}">
+      <rect x="0.5" y="0.5" width="839" height="223" rx="14" />
+    </clipPath>
+    <style>
+      .sans {{ font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }}
+      .num {{ font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }}
+    </style>
+  </defs>
 
-    pill_text = f"Auto-updated {date_text}"
-    pill_width = 210
-    pill_x = 840 - 32 - pill_width
+  <g clip-path="url(#{clip_id})">
+    <rect x="0" y="0" width="840" height="224" fill="{colors['surface']}" />
+    <rect x="0" y="0" width="840" height="3.5" fill="{colors['accent']}" />
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="223" rx="14" fill="none" stroke="{colors['border']}" stroke-width="1" />
 
-    return f"""<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"224\" viewBox=\"0 0 840 224\">\n  <defs>\n    <clipPath id=\"card\">\n      <rect x=\"0\" y=\"0\" width=\"840\" height=\"224\" rx=\"14\" />\n    </clipPath>\n  </defs>\n  <g clip-path=\"url(#card)\">\n    <rect x=\"0\" y=\"0\" width=\"840\" height=\"224\" fill=\"{colors['surface']}\" stroke=\"{colors['stroke']}\" />\n    <rect x=\"0\" y=\"0\" width=\"840\" height=\"3.5\" fill=\"{colors['accent']}\" />\n  </g>\n\n  <rect x=\"32\" y=\"20\" width=\"46\" height=\"46\" rx=\"10\" fill=\"{colors['badge_surface']}\" stroke=\"{colors['badge_stroke']}\" />\n  <image href=\"{logo_data_uri}\" x=\"39\" y=\"27\" width=\"32\" height=\"32\" />\n\n  <text x=\"90\" y=\"42\" fill=\"{colors['primary']}\" font-family=\"Arial, sans-serif\" font-size=\"22\" font-weight=\"700\">Kattis Problems</text>\n  <text x=\"90\" y=\"62\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"13\">Kaleb Cole  &#x00B7;  open.kattis.com/users/kaleb-cole</text>\n\n  <rect x=\"{pill_x}\" y=\"26\" width=\"{pill_width}\" height=\"28\" rx=\"14\" fill=\"none\" stroke=\"{colors['divider']}\" />\n  <circle cx=\"{pill_x + 16}\" cy=\"40\" r=\"4.5\" fill=\"{colors['green']}\" />\n  <text x=\"{pill_x + 28}\" y=\"44\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">{escape_xml(pill_text)}</text>\n\n  <text x=\"32\" y=\"122\" fill=\"{colors['primary']}\" font-family=\"Arial, sans-serif\" font-size=\"40\" font-weight=\"700\">{escape_xml(score_metric)}</text>\n  <text x=\"32\" y=\"142\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">Kattis Score</text>\n  <line x1=\"238\" y1=\"88\" x2=\"238\" y2=\"158\" stroke=\"{colors['divider']}\" />\n\n  <text x=\"266\" y=\"98\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">Global Rank</text>\n  <text x=\"266\" y=\"122\" fill=\"{colors['primary']}\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"600\">{escape_xml(global_rank)}</text>\n\n  <text x=\"402\" y=\"98\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">West Virginia</text>\n  <text x=\"402\" y=\"122\" fill=\"{colors['primary']}\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\">{escape_xml(wv_rank)}</text>\n\n  <text x=\"548\" y=\"98\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">WVU Tech</text>\n  <text x=\"548\" y=\"122\" fill=\"{colors['primary']}\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\">{escape_xml(wvu_rank)}</text>\n\n  <text x=\"680\" y=\"98\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">Solved Count</text>\n  <text x=\"680\" y=\"122\" fill=\"{colors['primary']}\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"600\">{escape_xml(solved_metric)}</text>\n\n  <rect x=\"{bar_x}\" y=\"{bar_y}\" width=\"{bar_w}\" height=\"{bar_h}\" rx=\"3\" fill=\"{colors['divider']}\" />\n  <rect x=\"{bar_x}\" y=\"{bar_y}\" width=\"{java_w:.3f}\" height=\"{bar_h}\" rx=\"3\" fill=\"#E47F43\" />\n  <rect x=\"{bar_x + java_w:.3f}\" y=\"{bar_y}\" width=\"{python_w:.3f}\" height=\"{bar_h}\" rx=\"3\" fill=\"{colors['python']}\" />\n\n  <circle cx=\"32\" cy=\"198\" r=\"4\" fill=\"#E47F43\" />\n  <text x=\"42\" y=\"202\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">Java {java_count} ({java_percent:.1f}%)</text>\n\n  <circle cx=\"198\" cy=\"198\" r=\"4\" fill=\"{colors['python']}\" />\n  <text x=\"208\" y=\"202\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">Python {python_count} ({python_percent:.1f}%)</text>\n\n  <text x=\"808\" y=\"202\" text-anchor=\"end\" fill=\"{colors['muted']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">{footer_metric}</text>\n</svg>\n"""
+  <g transform="translate(32, 24)">
+    <rect x="0" y="0" width="46" height="46" rx="11" fill="{colors['badge_surface']}" stroke="{colors['badge_stroke']}" />
+    <image x="4" y="4" width="38" height="38" href="{logo_data_uri}" preserveAspectRatio="xMidYMid meet" />
+
+    <text x="60" y="20" class="sans" font-size="18" font-weight="600" letter-spacing="-0.3" fill="{colors['primary']}">Kattis Problems</text>
+    <text x="60" y="39" class="sans" font-size="12.5" font-weight="400" fill="{colors['secondary']}">Kaleb Cole  &#x00B7;  open.kattis.com/users/kaleb-cole</text>
+
+    <g transform="translate(566, 9)">
+      <rect x="0" y="0" width="210" height="28" rx="14" fill="{colors['pill_surface']}" stroke="{colors['pill_stroke']}" />
+      <circle cx="15" cy="14" r="3.5" fill="{colors['green']}" />
+      <text x="26" y="18" class="sans" font-size="11.5" font-weight="500" fill="{colors['secondary']}">Auto-updated {escape_xml(date_text)}</text>
+    </g>
+  </g>
+
+  <line x1="32" y1="86" x2="808" y2="86" stroke="{colors['divider']}" stroke-width="1" />
+
+  <g transform="translate(32, 102)">
+    <text x="0" y="34" class="num" font-size="40" font-weight="700" letter-spacing="-1.2" fill="{colors['primary']}">{escape_xml(format_decimal(profile.get('score')))}</text>
+    <text x="0" y="54" class="sans" font-size="12" font-weight="500" fill="{colors['secondary']}">Kattis Score</text>
+
+    <line x1="158" y1="4" x2="158" y2="56" stroke="{colors['divider']}" stroke-width="1" />
+
+    <g transform="translate(190, 0)">
+      <text x="0" y="30" class="num" font-size="24" font-weight="600" letter-spacing="-0.5" fill="{colors['primary']}">#{format_number(profile.get('global_rank'))}</text>
+      <text x="0" y="51" class="sans" font-size="12" fill="{colors['secondary']}">Global Rank</text>
+    </g>
+
+    <g transform="translate(340, 0)">
+      <text x="0" y="30" class="num" font-size="24" font-weight="600" letter-spacing="-0.5" fill="{colors['primary']}">#{format_number(profile.get('west_virginia_rank'))} <tspan font-size="13" font-weight="400" fill="{colors['muted']}">of {format_number(profile.get('west_virginia_total'))}</tspan></text>
+      <text x="0" y="51" class="sans" font-size="12" fill="{colors['secondary']}">West Virginia</text>
+    </g>
+
+    <g transform="translate(490, 0)">
+      <text x="0" y="30" class="num" font-size="24" font-weight="600" letter-spacing="-0.5" fill="{colors['primary']}">#{format_number(profile.get('wvu_tech_rank'))} <tspan font-size="13" font-weight="400" fill="{colors['muted']}">of {format_number(profile.get('wvu_tech_total'))}</tspan></text>
+      <text x="0" y="51" class="sans" font-size="12" fill="{colors['secondary']}">WVU Tech</text>
+    </g>
+
+    <g transform="translate(640, 0)">
+      <text x="0" y="30" class="num" font-size="24" font-weight="600" letter-spacing="-0.5" fill="{colors['primary']}">{summary['solved_count']} <tspan font-size="13" font-weight="400" fill="{colors['muted']}">solved</tspan></text>
+      <text x="0" y="51" class="sans" font-size="12" fill="{colors['secondary']}">{summary['total_solved_files']} files in repo</text>
+    </g>
+  </g>
+
+  <g transform="translate(32, 178)">
+    <rect x="0" y="0" width="776" height="6" rx="3" fill="{colors['divider']}" />
+    <rect x="0" y="0" width="{java_width:.3f}" height="6" rx="3" fill="{colors['java']}" />
+    <rect x="{java_width + gap:.3f}" y="0" width="{python_width:.3f}" height="6" rx="3" fill="{colors['python']}" />
+
+    <circle cx="4" cy="22" r="4" fill="{colors['java']}" />
+    <text x="14" y="26" class="sans" font-size="12" fill="{colors['secondary']}">Java: {java_count} ({java_percent:.1f}%)</text>
+
+    <circle cx="138" cy="22" r="4" fill="{colors['python']}" />
+    <text x="148" y="26" class="sans" font-size="12" fill="{colors['secondary']}">Python: {python_count} ({python_percent:.1f}%)</text>
+
+    <text x="776" y="26" text-anchor="end" class="sans" font-size="12" fill="{colors['secondary']}">{summary['lines_of_code']:,} LOC  &#x00B7;  {summary['dual_language_count']} Dual-Language Solutions</text>
+  </g>
+</svg>
+"""
 
 
 def create_rankings_svg(data, dark):
     profile = data.get("profile", {})
     summary = data["summary"]
-    difficulty_counts = summary["difficulty_counts"]
+
+    difficulty_counts = {
+        "Easy": summary["difficulty_counts"].get("Easy", 0),
+        "Medium": summary["difficulty_counts"].get("Medium", 0),
+        "Hard": summary["difficulty_counts"].get("Hard", 0),
+    }
     verified = summary["verified_solved_count"]
 
     colors = {
-        "accent": "#E3AD00" if dark else "#FFBE00",
         "surface": "#161B22" if dark else "#FFFFFF",
-        "stroke": "#30363D" if dark else "#D0D7DE",
+        "border": "#30363D" if dark else "#D0D7DE",
         "primary": "#F0F6FC" if dark else "#1F2328",
         "secondary": "#8B949E" if dark else "#59636E",
         "muted": "#6E7681" if dark else "#6E7781",
@@ -477,7 +546,12 @@ def create_rankings_svg(data, dark):
         for problem in data["problems"]
         if problem["solved"] and "difficulty" in problem
     ]
-    solved_with_difficulty.sort(key=lambda problem: (-problem["difficulty"], problem.get("title", problem["slug"])))
+    solved_with_difficulty.sort(
+        key=lambda problem: (-problem["difficulty"], problem.get("title", problem["slug"]))
+    )
+
+    peak = "n/a"
+    top_titles = "n/a"
     if solved_with_difficulty:
         peak_problem = solved_with_difficulty[0]
         peak = peak_problem.get("difficulty_display", format_decimal(peak_problem["difficulty"]))
@@ -485,9 +559,6 @@ def create_rankings_svg(data, dark):
             sanitize_text(problem.get("title", problem["slug"]))
             for problem in solved_with_difficulty[:2]
         )
-        footer = f"Peak verified difficulty: {peak} ({top_titles})"
-    else:
-        footer = "Peak verified difficulty: n/a"
 
     left_rows = [
         (
@@ -516,35 +587,70 @@ def create_rankings_svg(data, dark):
         ("Hard", "5.5+", difficulty_counts["Hard"], colors["hard"]),
     ]
 
-    right_x = 452
-    bar_x = right_x + 115
-    bar_w = 210
-    bar_h = 10
-    y_positions = [86, 118, 150]
-
-    rows_svg = []
+    left_rows_svg = []
     for index, (name, subtitle, value, dot) in enumerate(left_rows):
-        y = 72 + index * 42
-        rows_svg.append(
-            f'<circle cx="40" cy="{y - 4}" r="5" fill="{dot}" />'
-            f'<text x="52" y="{y - 1}" fill="{colors["primary"]}" font-family="Arial, sans-serif" font-size="14" font-weight="600">{escape_xml(name)}</text>'
-            f'<text x="52" y="{y + 15}" fill="{colors["secondary"]}" font-family="Arial, sans-serif" font-size="12">{escape_xml(subtitle)}</text>'
-            f'<text x="392" y="{y + 4}" text-anchor="end" fill="{colors["primary"]}" font-family="Arial, sans-serif" font-size="15" font-weight="600">{escape_xml(value)}</text>'
+        y = [32, 81, 130][index]
+        if " / " in value:
+            rank, total = value.split(" / ", 1)
+            rank_value = (
+                f"{escape_xml(rank)} "
+                f"<tspan font-size=\"12\" font-weight=\"400\" fill=\"{colors['muted']}\">/ {escape_xml(total)}</tspan>"
+            )
+        else:
+            rank_value = escape_xml(value)
+        left_rows_svg.append(
+            f'<g transform="translate(0, {y})">'
+            f'<circle cx="5" cy="10" r="4" fill="{dot}" />'
+            f'<text x="18" y="14" class="sans" font-size="13.5" font-weight="600" fill="{colors["primary"]}">{escape_xml(name)}</text>'
+            f'<text x="18" y="30" class="sans" font-size="11" fill="{colors["secondary"]}">{escape_xml(subtitle)}</text>'
+            f'<text x="356" y="15" text-anchor="end" class="num" font-size="15" font-weight="600" fill="{colors["primary"]}">{rank_value}</text>'
+            "</g>"
         )
 
-    bars_svg = []
-    for row, y in zip(difficulty_rows, y_positions):
-        label, range_text, count, color = row
-        fill_width = bar_w * (count / verified) if verified else 0
-        percentage = (count / verified * 100) if verified else 0.0
-        bars_svg.append(
-            f'<text x="{right_x}" y="{y + 2}" fill="{colors["secondary"]}" font-family="Arial, sans-serif" font-size="12">{escape_xml(label)} ({escape_xml(range_text)})</text>'
-            f'<rect x="{bar_x}" y="{y - 8}" width="{bar_w}" height="{bar_h}" rx="5" fill="{colors["divider"]}" />'
-            f'<rect x="{bar_x}" y="{y - 8}" width="{fill_width:.3f}" height="{bar_h}" rx="5" fill="{color}" />'
-            f'<text x="{bar_x + bar_w + 112}" y="{y + 2}" text-anchor="end" fill="{colors["primary"]}" font-family="Arial, sans-serif" font-size="12" font-weight="600">{count} ({percentage:.1f}%)</text>'
+    bar_rows_svg = []
+    for index, (label, range_text, count, color) in enumerate(difficulty_rows):
+        y = [36, 74, 112][index]
+        range_x = 72 if label == "Medium" else 52
+        fill_width = 136 * (count / verified) if verified else 0.0
+        pct = (count / verified * 100) if verified else 0.0
+        bar_rows_svg.append(
+            f'<g transform="translate(0, {y})">'
+            f'<circle cx="4" cy="9" r="3.5" fill="{color}" />'
+            f'<text x="16" y="13" class="sans" font-size="13" font-weight="500" fill="{colors["primary"]}">{label}</text>'
+            f'<text x="{range_x}" y="13" class="sans" font-size="11" fill="{colors["muted"]}">{range_text}</text>'
+            f'<rect x="134" y="6" width="136" height="6" rx="3" fill="{colors["divider"]}" />'
+            f'<rect x="134" y="6" width="{fill_width:.3f}" height="6" rx="3" fill="{color}" />'
+            f'<text x="356" y="13" text-anchor="end" class="num" font-size="13" font-weight="600" fill="{colors["primary"]}">{count} <tspan font-size="11" font-weight="400" fill="{colors["muted"]}">({pct:.1f}%)</tspan></text>'
+            "</g>"
         )
 
-    return f"""<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"202\" viewBox=\"0 0 840 202\">\n  <rect x=\"0\" y=\"0\" width=\"840\" height=\"202\" rx=\"14\" fill=\"{colors['surface']}\" stroke=\"{colors['stroke']}\" />\n  <line x1=\"420\" y1=\"16\" x2=\"420\" y2=\"186\" stroke=\"{colors['divider']}\" />\n\n  <text x=\"32\" y=\"36\" fill=\"{colors['primary']}\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"700\">LIVE KATTIS STANDINGS</text>\n  {''.join(rows_svg)}\n\n  <text x=\"{right_x}\" y=\"36\" fill=\"{colors['primary']}\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"700\">DIFFICULTY PROFILE</text>\n  <text x=\"{right_x + 168}\" y=\"36\" fill=\"{colors['secondary']}\" font-family=\"Arial, sans-serif\" font-size=\"12\">{summary['verified_solved_count']} verified of {summary['solved_count']}</text>\n  {''.join(bars_svg)}\n\n  <line x1=\"{right_x}\" y1=\"170\" x2=\"808\" y2=\"170\" stroke=\"{colors['divider']}\" />\n  <text x=\"{right_x}\" y=\"188\" fill=\"{colors['muted']}\" font-family=\"Arial, sans-serif\" font-size=\"11\">{escape_xml(footer)}</text>\n</svg>\n"""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="202" viewBox="0 0 840 202">
+  <defs>
+    <style>
+      .sans {{ font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }}
+      .num {{ font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }}
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="201" rx="14" fill="{colors['surface']}" stroke="{colors['border']}" stroke-width="1" />
+  <line x1="420" y1="22" x2="420" y2="180" stroke="{colors['divider']}" stroke-width="1" />
+
+  <g transform="translate(32, 26)">
+    <text x="0" y="10" class="sans" font-size="11" font-weight="600" letter-spacing="0.7" fill="{colors['muted']}">LIVE KATTIS STANDINGS</text>
+    {''.join(left_rows_svg)}
+    <line x1="0" y1="73" x2="356" y2="73" stroke="{colors['divider']}" stroke-width="1" />
+    <line x1="0" y1="122" x2="356" y2="122" stroke="{colors['divider']}" stroke-width="1" />
+  </g>
+
+  <g transform="translate(452, 26)">
+    <text x="0" y="10" class="sans" font-size="11" font-weight="600" letter-spacing="0.7" fill="{colors['muted']}">DIFFICULTY PROFILE</text>
+    <text x="356" y="10" text-anchor="end" class="sans" font-size="11" fill="{colors['muted']}">{summary['verified_solved_count']} verified of {summary['solved_count']}</text>
+    {''.join(bar_rows_svg)}
+    <line x1="0" y1="142" x2="356" y2="142" stroke="{colors['divider']}" stroke-width="1" />
+    <text x="0" y="160" class="sans" font-size="11.5" fill="{colors['secondary']}">Peak verified difficulty: <tspan font-weight="600" fill="{colors['primary']}">{escape_xml(peak)}</tspan> ({escape_xml(top_titles)})</text>
+  </g>
+</svg>
+"""
 
 
 def markdown_cell(value):
@@ -571,16 +677,19 @@ def solution_link(problem):
     if not solved_paths:
         return "n/a"
     path = solved_paths[0]
-    return f"[{markdown_cell(path)}]({path})"
+    filename = Path(path).name
+    return f"[`{markdown_cell(filename)}`]({path})"
 
 
-def build_problem_table(rows, include_tier=True):
+def build_problem_table(rows, include_tier=True, bold_difficulty=False):
     header = "| Problem | Difficulty | Tier | Language | Solution |\n| --- | ---: | --- | --- | --- |\n" if include_tier else "| Problem | Difficulty | Language | Solution |\n| --- | ---: | --- | --- |\n"
     lines = [header]
     for problem in rows:
         title = markdown_cell(problem.get("title", problem["slug"]))
         problem_link = f"[{title}](https://open.kattis.com/problems/{problem['slug']})"
         difficulty = markdown_cell(format_problem_difficulty(problem))
+        if bold_difficulty and difficulty != "Queued":
+            difficulty = f"**{difficulty}**"
         language = markdown_cell(language_label(problem))
         link = solution_link(problem)
         if include_tier:
@@ -643,6 +752,7 @@ def render_readme_block(data):
     lines.append('<a href="https://open.kattis.com/users/kaleb-cole">')
     lines.append("<picture>")
     lines.append('<source media="(prefers-color-scheme: dark)" srcset="assets/kattis-hero-dark.svg">')
+    lines.append('<source media="(prefers-color-scheme: light)" srcset="assets/kattis-hero-light.svg">')
     lines.append('<img src="assets/kattis-hero-light.svg" width="840" alt="Kattis hero summary">')
     lines.append("</picture>")
     lines.append("</a>")
@@ -652,6 +762,7 @@ def render_readme_block(data):
     lines.append('<a href="https://open.kattis.com/users/kaleb-cole">')
     lines.append("<picture>")
     lines.append('<source media="(prefers-color-scheme: dark)" srcset="assets/kattis-rankings-dark.svg">')
+    lines.append('<source media="(prefers-color-scheme: light)" srcset="assets/kattis-rankings-light.svg">')
     lines.append('<img src="assets/kattis-rankings-light.svg" width="840" alt="Kattis standings and difficulty profile">')
     lines.append("</picture>")
     lines.append("</a>")
@@ -659,7 +770,7 @@ def render_readme_block(data):
     lines.append("")
     lines.append("## Hardest Solved")
     lines.append("")
-    lines.append(build_problem_table(solved_verified[:10], include_tier=True).rstrip())
+    lines.append(build_problem_table(solved_verified[:10], include_tier=True, bold_difficulty=True).rstrip())
     lines.append("")
     lines.append("## Full Archive")
     lines.append("")
@@ -707,7 +818,7 @@ def render_readme_block(data):
 
 def apply_readme_block(block):
     replacement = f"{README_START}\n{block}{README_END}"
-    return f"# Kattis Problems\n\n{replacement}\n"
+    return f"{replacement}\n"
 
 
 def outputs(data):

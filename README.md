@@ -1,10 +1,9 @@
-# Kattis Problems
-
 <!-- KATTIS:START -->
 <p align="center">
 <a href="https://open.kattis.com/users/kaleb-cole">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/kattis-hero-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/kattis-hero-light.svg">
 <img src="assets/kattis-hero-light.svg" width="840" alt="Kattis hero summary">
 </picture>
 </a>
@@ -14,6 +13,7 @@
 <a href="https://open.kattis.com/users/kaleb-cole">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/kattis-rankings-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/kattis-rankings-light.svg">
 <img src="assets/kattis-rankings-light.svg" width="840" alt="Kattis standings and difficulty profile">
 </picture>
 </a>
@@ -23,16 +23,16 @@
 
 | Problem | Difficulty | Tier | Language | Solution |
 | --- | ---: | --- | --- | --- |
-| [Stacking Cups](https://open.kattis.com/problems/stackingcups) | 4.6 | Medium | Java | [Solved/StackingCups.java](Solved/StackingCups.java) |
-| [Rise and Fall](https://open.kattis.com/problems/riseandfall) | 4.3 | Medium | Python | [Solved/rise_and_fall.py](Solved/rise_and_fall.py) |
-| [ABC String](https://open.kattis.com/problems/abcstring) | 3.8 | Medium | Java | [Solved/ABCString.java](Solved/ABCString.java) |
-| [Tournament Seeding](https://open.kattis.com/problems/tournamentseeding) | 3.8 | Medium | Java | [Solved/TournamentSeeding.java](Solved/TournamentSeeding.java) |
-| [Missing Gnomes](https://open.kattis.com/problems/missinggnomes) | 3.3 | Medium | Java | [Solved/MissingGnomes.java](Solved/MissingGnomes.java) |
-| [Who Goes There?](https://open.kattis.com/problems/whogoesthere) | 3.2 | Medium | Java | [Solved/WhoGoesThere.java](Solved/WhoGoesThere.java) |
-| [Champernowne Count](https://open.kattis.com/problems/champernownecount) | 3.1 | Medium | Java | [Solved/ChampernowneCount.java](Solved/ChampernowneCount.java) |
-| [A Pivotal Question](https://open.kattis.com/problems/apivotalquestion) | 2.9 | Medium | Java | [Solved/APivotalQuestion.java](Solved/APivotalQuestion.java) |
-| [Simple Addition](https://open.kattis.com/problems/simpleaddition) | 2.9 | Medium | Python | [Solved/simple_addition.py](Solved/simple_addition.py) |
-| [Summer Trip](https://open.kattis.com/problems/summertrip) | 2.9 | Medium | Java | [Solved/SummerTrip.java](Solved/SummerTrip.java) |
+| [Stacking Cups](https://open.kattis.com/problems/stackingcups) | **4.6** | Medium | Java | [`StackingCups.java`](Solved/StackingCups.java) |
+| [Rise and Fall](https://open.kattis.com/problems/riseandfall) | **4.3** | Medium | Python | [`rise_and_fall.py`](Solved/rise_and_fall.py) |
+| [ABC String](https://open.kattis.com/problems/abcstring) | **3.8** | Medium | Java | [`ABCString.java`](Solved/ABCString.java) |
+| [Tournament Seeding](https://open.kattis.com/problems/tournamentseeding) | **3.8** | Medium | Java | [`TournamentSeeding.java`](Solved/TournamentSeeding.java) |
+| [Missing Gnomes](https://open.kattis.com/problems/missinggnomes) | **3.3** | Medium | Java | [`MissingGnomes.java`](Solved/MissingGnomes.java) |
+| [Who Goes There?](https://open.kattis.com/problems/whogoesthere) | **3.2** | Medium | Java | [`WhoGoesThere.java`](Solved/WhoGoesThere.java) |
+| [Champernowne Count](https://open.kattis.com/problems/champernownecount) | **3.1** | Medium | Java | [`ChampernowneCount.java`](Solved/ChampernowneCount.java) |
+| [A Pivotal Question](https://open.kattis.com/problems/apivotalquestion) | **2.9** | Medium | Java | [`APivotalQuestion.java`](Solved/APivotalQuestion.java) |
+| [Simple Addition](https://open.kattis.com/problems/simpleaddition) | **2.9** | Medium | Python | [`simple_addition.py`](Solved/simple_addition.py) |
+| [Summer Trip](https://open.kattis.com/problems/summertrip) | **2.9** | Medium | Java | [`SummerTrip.java`](Solved/SummerTrip.java) |
 
 ## Full Archive
 
@@ -43,18 +43,18 @@
 
 | Problem | Difficulty | Language | Solution |
 | --- | ---: | --- | --- |
-| [Stacking Cups](https://open.kattis.com/problems/stackingcups) | 4.6 | Java | [Solved/StackingCups.java](Solved/StackingCups.java) |
-| [Rise and Fall](https://open.kattis.com/problems/riseandfall) | 4.3 | Python | [Solved/rise_and_fall.py](Solved/rise_and_fall.py) |
-| [ABC String](https://open.kattis.com/problems/abcstring) | 3.8 | Java | [Solved/ABCString.java](Solved/ABCString.java) |
-| [Tournament Seeding](https://open.kattis.com/problems/tournamentseeding) | 3.8 | Java | [Solved/TournamentSeeding.java](Solved/TournamentSeeding.java) |
-| [Missing Gnomes](https://open.kattis.com/problems/missinggnomes) | 3.3 | Java | [Solved/MissingGnomes.java](Solved/MissingGnomes.java) |
-| [Who Goes There?](https://open.kattis.com/problems/whogoesthere) | 3.2 | Java | [Solved/WhoGoesThere.java](Solved/WhoGoesThere.java) |
-| [Champernowne Count](https://open.kattis.com/problems/champernownecount) | 3.1 | Java | [Solved/ChampernowneCount.java](Solved/ChampernowneCount.java) |
-| [A Pivotal Question](https://open.kattis.com/problems/apivotalquestion) | 2.9 | Java | [Solved/APivotalQuestion.java](Solved/APivotalQuestion.java) |
-| [Simple Addition](https://open.kattis.com/problems/simpleaddition) | 2.9 | Python | [Solved/simple_addition.py](Solved/simple_addition.py) |
-| [Summer Trip](https://open.kattis.com/problems/summertrip) | 2.9 | Java | [Solved/SummerTrip.java](Solved/SummerTrip.java) |
-| [Thank God it’s Friday](https://open.kattis.com/problems/tgif) | 2.9 | Python | [Solved/tgif.py](Solved/tgif.py) |
-| [Charting Progress](https://open.kattis.com/problems/chartingprogress) | 2.8 | Java | [Solved/ChartingProgress.java](Solved/ChartingProgress.java) |
+| [Stacking Cups](https://open.kattis.com/problems/stackingcups) | 4.6 | Java | [`StackingCups.java`](Solved/StackingCups.java) |
+| [Rise and Fall](https://open.kattis.com/problems/riseandfall) | 4.3 | Python | [`rise_and_fall.py`](Solved/rise_and_fall.py) |
+| [ABC String](https://open.kattis.com/problems/abcstring) | 3.8 | Java | [`ABCString.java`](Solved/ABCString.java) |
+| [Tournament Seeding](https://open.kattis.com/problems/tournamentseeding) | 3.8 | Java | [`TournamentSeeding.java`](Solved/TournamentSeeding.java) |
+| [Missing Gnomes](https://open.kattis.com/problems/missinggnomes) | 3.3 | Java | [`MissingGnomes.java`](Solved/MissingGnomes.java) |
+| [Who Goes There?](https://open.kattis.com/problems/whogoesthere) | 3.2 | Java | [`WhoGoesThere.java`](Solved/WhoGoesThere.java) |
+| [Champernowne Count](https://open.kattis.com/problems/champernownecount) | 3.1 | Java | [`ChampernowneCount.java`](Solved/ChampernowneCount.java) |
+| [A Pivotal Question](https://open.kattis.com/problems/apivotalquestion) | 2.9 | Java | [`APivotalQuestion.java`](Solved/APivotalQuestion.java) |
+| [Simple Addition](https://open.kattis.com/problems/simpleaddition) | 2.9 | Python | [`simple_addition.py`](Solved/simple_addition.py) |
+| [Summer Trip](https://open.kattis.com/problems/summertrip) | 2.9 | Java | [`SummerTrip.java`](Solved/SummerTrip.java) |
+| [Thank God it’s Friday](https://open.kattis.com/problems/tgif) | 2.9 | Python | [`tgif.py`](Solved/tgif.py) |
+| [Charting Progress](https://open.kattis.com/problems/chartingprogress) | 2.8 | Java | [`ChartingProgress.java`](Solved/ChartingProgress.java) |
 </details>
 
 <details>
