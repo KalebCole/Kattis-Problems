@@ -98,15 +98,16 @@ def outputs(data):
         stats=[("Java",summary["language_counts"].get("Java",0)),("Python",summary["language_counts"].get("Python",0)),("Backlog",summary["backlog_count"]),("Lines of code",f'{summary["lines_of_code"]:,}')]
         labels=''.join(f'<text x="{40+i*180}" y="120" fill="{muted}" font-size="12">{k}</text><text x="{40+i*180}" y="142" fill="{fg}" font-size="17">{v}</text>' for i,(k,v) in enumerate(stats))
         return f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="200" viewBox="0 0 780 200"><rect width="780" height="200" fill="{bg}"/><text x="40" y="75" fill="{fg}" font-family="Arial,sans-serif" font-size="48" font-weight="600">{summary["solved_count"]} Solved</text>{labels}{"".join(bars)}</svg>\n'
-    def table(rows):
-        return '| Problem | Difficulty | Language | Solution |\n| --- | ---: | --- | --- |\n'+''.join(f'| [{esc(p.get("title",p["slug"]))}](https://open.kattis.com/problems/{p["slug"]}) | {p.get("difficulty","-")} | {next(iter(p["language_file_counts"]), "-")} | [{esc(p["files"][0])}](../{esc(p["files"][0])}) |\n' for p in rows)
+    def markdown_cell(value): return str(value).replace("|", "\\|")
+    def table(rows, solution_prefix="../"):
+        return '| Problem | Difficulty | Language | Solution |\n| --- | ---: | --- | --- |\n'+''.join(f'| [{markdown_cell(p.get("title",p["slug"]))}](https://open.kattis.com/problems/{p["slug"]}) | {p.get("difficulty","-")} | {next(iter(p["language_file_counts"]), "-")} | [{markdown_cell(p["files"][0])}]({solution_prefix}{p["files"][0]}) |\n' for p in rows)
     solved=sorted((p for p in problems if p["solved"]),key=lambda p:(-float(p.get("difficulty",-1)),p["slug"]))
     hard=sorted(solved,key=lambda p:-float(p.get("difficulty",-1)))
     easy=sorted(solved,key=lambda p:float(p.get("difficulty",999)))
     langs={l:[p for p in solved if l in p["language_file_counts"]] for l in sorted({l for p in solved for l in p["language_file_counts"]})}
-    readme='# Kattis Problems\n\n<picture>\n<source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-calm-dark.svg">\n<img alt="Kattis problem solving telemetry" src="assets/telemetry-calm-light.svg">\n</picture>\n\n[Open Interactive Dashboard](https://kalebcole.github.io/Kattis-Problems/) · [Hardest First](docs/by-difficulty-hard.md) · [Easiest First](docs/by-difficulty-easy.md) · [By Language](docs/by-language.md) · [Backlog](docs/backlog.md)\n\n## Hardest Solved\n\n'+table(hard[:5])+'\n## All Solutions\n\n'
+    readme='# Kattis Problems\n\n<picture>\n<source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-calm-dark.svg">\n<img alt="Kattis problem solving telemetry" src="assets/telemetry-calm-light.svg">\n</picture>\n\n[Open Interactive Dashboard](https://kalebcole.github.io/Kattis-Problems/) · [Hardest First](docs/by-difficulty-hard.md) · [Easiest First](docs/by-difficulty-easy.md) · [By Language](docs/by-language.md) · [Backlog](docs/backlog.md)\n\n## Hardest Solved\n\n'+table(hard[:5], "")+'\n## All Solutions\n\n'
     for lang in ("Java","Python"):
-        ps=[p for p in solved if lang in p["language_file_counts"]]; readme+=f'<details>\n<summary>{lang} Solutions ({len(ps)})</summary>\n\n'+table(ps)+'</details>\n\n'
+        ps=[p for p in solved if lang in p["language_file_counts"]]; readme+=f'<details>\n<summary>{lang} Solutions ({len(ps)})</summary>\n\n'+table(ps, "")+'</details>\n\n'
     result={"data/problems.json":json.dumps(data,indent=2,sort_keys=True)+"\n","README.md":readme,"assets/telemetry-calm-light.svg":svg(False),"assets/telemetry-calm-dark.svg":svg(True),"docs/by-difficulty-hard.md":"# Hardest First\n\n"+table(hard),"docs/by-difficulty-easy.md":"# Easiest First\n\n"+table(easy),"docs/by-language.md":"# By Language\n\n"+''.join(f'## {l}\n\n{table(ps)}\n' for l,ps in langs.items()),"docs/backlog.md":"# Backlog\n\n"+table([p for p in problems if not p["solved"]])}
     result["README.md"] = result["README.md"].rstrip() + "\n"
     return result

@@ -5,7 +5,7 @@
 | Problem | Difficulty | Language | Solution |
 | --- | ---: | --- | --- |
 | [Homework](https://open.kattis.com/problems/homework) | 6.4 | Java | [Solved/Homework.java](../Solved/Homework.java) |
-| [Let&#x27;s Play Monopoly!](https://open.kattis.com/problems/monopoly) | 5.8 | Java | [Solved/Monopoly.java](../Solved/Monopoly.java) |
+| [Let's Play Monopoly!](https://open.kattis.com/problems/monopoly) | 5.8 | Java | [Solved/Monopoly.java](../Solved/Monopoly.java) |
 | [Stacking Cups](https://open.kattis.com/problems/stackingcups) | 4.6 | Java | [Solved/StackingCups.java](../Solved/StackingCups.java) |
 | [ABC String](https://open.kattis.com/problems/abcstring) | 3.8 | Java | [Solved/ABCString.java](../Solved/ABCString.java) |
 | [Tournament Seeding](https://open.kattis.com/problems/tournamentseeding) | 3.8 | Java | [Solved/TournamentSeeding.java](../Solved/TournamentSeeding.java) |
@@ -29,11 +29,11 @@
 | [Not Amused](https://open.kattis.com/problems/notamused) | 2.3 | Java | [Solved/NotAmused.java](../Solved/NotAmused.java) |
 | [Shopping List](https://open.kattis.com/problems/shoppinglist) | 2.2 | Java | [Solved/ShoppingList.java](../Solved/ShoppingList.java) |
 | [Assigning Workstations](https://open.kattis.com/problems/workstations) | 2.2 | Java | [Solved/AssigningWorkstations.java](../Solved/AssigningWorkstations.java) |
-| [Bobby&#x27;s Bet](https://open.kattis.com/problems/bobby) | 2.1 | Java | [Solved/BobbysBet.java](../Solved/BobbysBet.java) |
+| [Bobby's Bet](https://open.kattis.com/problems/bobby) | 2.1 | Java | [Solved/BobbysBet.java](../Solved/BobbysBet.java) |
 | [Building Pyramids](https://open.kattis.com/problems/buildingpyramids) | 2.1 | Java | [Solved/BuildingPyramids.java](../Solved/BuildingPyramids.java) |
 | [Cokolada](https://open.kattis.com/problems/cokolada) | 2.1 | Java | [Solved/Cokolada.java](../Solved/Cokolada.java) |
 | [Espresso Bucks](https://open.kattis.com/problems/espressobucks) | 2.1 | Java | [Solved/EspressoBucks.java](../Solved/EspressoBucks.java) |
-| [Euler&#x27;s Number](https://open.kattis.com/problems/eulersnumber) | 2.1 | Java | [Solved/EulersNumber.java](../Solved/EulersNumber.java) |
+| [Euler's Number](https://open.kattis.com/problems/eulersnumber) | 2.1 | Java | [Solved/EulersNumber.java](../Solved/EulersNumber.java) |
 | [Heliocentric](https://open.kattis.com/problems/heliocentric) | 2.1 | Java | [Solved/Heliocentric.java](../Solved/Heliocentric.java) |
 | [Hunt the Wumpus](https://open.kattis.com/problems/huntthewumpus) | 2.1 | Java | [Solved/HuntTheWumpus.java](../Solved/HuntTheWumpus.java) |
 | [Sailing Friends](https://open.kattis.com/problems/sailingfriends) | 2.1 | Java | [Solved/SailingFriends.java](../Solved/SailingFriends.java) |
@@ -41,12 +41,12 @@
 | [Variable Arithmetic](https://open.kattis.com/problems/variablearithmetic) | 2.1 | Java | [Solved/VariableArithmetic.java](../Solved/VariableArithmetic.java) |
 | [Busy Schedule](https://open.kattis.com/problems/busyschedule) | 2.0 | Java | [Solved/BusySchedule.java](../Solved/BusySchedule.java) |
 | [Climbing Worm](https://open.kattis.com/problems/climbingworm) | 2.0 | Java | [Solved/ClimbingWorm.java](../Solved/ClimbingWorm.java) |
-| [Don&#x27;t Be Fake](https://open.kattis.com/problems/dontbefake) | 2.0 | Java | [Solved/DontBeFake.java](../Solved/DontBeFake.java) |
+| [Don't Be Fake](https://open.kattis.com/problems/dontbefake) | 2.0 | Java | [Solved/DontBeFake.java](../Solved/DontBeFake.java) |
 | [Exam](https://open.kattis.com/problems/exam) | 2.0 | Java | [Solved/Exam.java](../Solved/Exam.java) |
 | [Some Sum](https://open.kattis.com/problems/somesum) | 2.0 | Java | [Solved/SomeSum.java](../Solved/SomeSum.java) |
 | [Sun and Moon](https://open.kattis.com/problems/sunandmoon) | 2.0 | Java | [Solved/SunAndMoon.java](../Solved/SunAndMoon.java) |
 | [UTF](https://open.kattis.com/problems/utf8) | 2.0 | Java | [Solved/UTF8.java](../Solved/UTF8.java) |
-| [Ocean&#x27;s Anti](https://open.kattis.com/problems/anti11) | 1.9 | Java | [Solved/Anti11.java](../Solved/Anti11.java) |
+| [Ocean's Anti](https://open.kattis.com/problems/anti11) | 1.9 | Java | [Solved/Anti11.java](../Solved/Anti11.java) |
 | [Anti](https://open.kattis.com/problems/antipalindrome) | 1.9 | Java | [Solved/AntiPalindrome.java](../Solved/AntiPalindrome.java) |
 | [Attendance](https://open.kattis.com/problems/attendance2) | 1.9 | Java | [Solved/Attendence.java](../Solved/Attendence.java) |
 | [Cooking Water](https://open.kattis.com/problems/cookingwater) | 1.9 | Java | [Solved/CookingWater.java](../Solved/CookingWater.java) |
@@ -57,7 +57,7 @@
 | [Beehives](https://open.kattis.com/problems/beehives) | 1.8 | Java | [Solved/Beehives.java](../Solved/Beehives.java) |
 | [Bounding Robots](https://open.kattis.com/problems/boundingrobots) | 1.8 | Java | [Solved/BoundingRobots.java](../Solved/BoundingRobots.java) |
 | [Espresso!](https://open.kattis.com/problems/espresso) | 1.8 | Java | [Solved/Espresso.java](../Solved/Espresso.java) |
-| [Goldbach&#x27;s Conjecture](https://open.kattis.com/problems/goldbach2) | 1.8 | Java | [Solved/GoldbachsConjecture.java](../Solved/GoldbachsConjecture.java) |
+| [Goldbach's Conjecture](https://open.kattis.com/problems/goldbach2) | 1.8 | Java | [Solved/GoldbachsConjecture.java](../Solved/GoldbachsConjecture.java) |
 | [Hay Points](https://open.kattis.com/problems/haypoints) | 1.8 | Java | [Solved/HayPoints.java](../Solved/HayPoints.java) |
 | [Mult!](https://open.kattis.com/problems/mult) | 1.8 | Java | [Solved/Mult.java](../Solved/Mult.java) |
 | [Prerequisites?](https://open.kattis.com/problems/prerequisites) | 1.8 | Java | [Solved/Prerequisites.java](../Solved/Prerequisites.java) |
