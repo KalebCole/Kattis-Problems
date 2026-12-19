@@ -31,7 +31,10 @@ class FetchEnrichTests(unittest.TestCase):
     def test_fetch_problem_metadata_url_and_parse(self):
         html = '<h1 class="book-page-heading">Test</h1><span class="difficulty_number">3.2</span>'
         with patch.object(sync, "fetch_html", return_value=html) as fetch:
-            self.assertEqual(sync.fetch_problem_metadata("test-slug"), sync.parse_problem_html(html))
+            self.assertEqual(
+                sync.fetch_problem_metadata("test-slug"),
+                {"title": "Test", "difficulty": 3.2, "difficulty_display": "3.2"},
+            )
         fetch.assert_called_once_with("https://open.kattis.com/problems/test-slug")
 
     def test_live_profile_fetches_all_pages(self):
@@ -45,13 +48,29 @@ class FetchEnrichTests(unittest.TestCase):
             result = sync.fetch_live_profile()
         self.assertEqual(set(result), {"global_rank", "score", "west_virginia_rank", "west_virginia_total", "wvu_tech_rank", "wvu_tech_total", "usa_ranked_users", "last_updated"})
         self.assertEqual(fetch.call_count, 4)
-        self.assertEqual(result["last_updated"], "fixed")
+        self.assertEqual(
+            result,
+            {
+                "global_rank": 2529,
+                "score": 412.3,
+                "west_virginia_rank": 1,
+                "west_virginia_total": 56,
+                "wvu_tech_rank": 2,
+                "wvu_tech_total": 59,
+                "usa_ranked_users": 37960,
+                "last_updated": "fixed",
+            },
+        )
 
     def test_enrich_cache_and_online_merge(self):
         item = {"slug": "sample"}
         with patch.object(sync, "fetch_problem_metadata") as fetch:
-            sync.enrich_problem(item.copy(), {"title": "Saved", "difficulty": 2.8}, False)
+            cached_result = sync.enrich_problem(item.copy(), {"title": "Saved", "difficulty": 2.8}, False)
         fetch.assert_not_called()
+        self.assertEqual(cached_result["title"], "Saved")
+        self.assertEqual(cached_result["difficulty"], 2.8)
+        self.assertIsInstance(cached_result["difficulty"], float)
+        self.assertEqual(cached_result["tier"], "Medium")
         with patch.object(sync, "fetch_problem_metadata", return_value={"title": "New\u2014Title", "difficulty": "3.4", "difficulty_display": "3.4"}) as fetch:
             result = sync.enrich_problem(item.copy(), {}, False)
         fetch.assert_called_once_with("sample")
