@@ -20,13 +20,13 @@ class LoadingAndSvgTests(unittest.TestCase):
             missing["new"] = "value"
             self.assertNotIn("new", sync.DEFAULT_SLUG_OVERRIDES)
             path = Path(temp_dir) / "overrides.json"
-            path.write_text(json.dumps({"123": 456, "Homework": "custom"}))
+            path.write_text(json.dumps({"123": 456, "homework": "custom"}))
             loaded = sync.load_slug_overrides(path)
             self.assertEqual(loaded["123"], "456")
-            self.assertEqual(loaded["Homework"], "custom")
+            self.assertEqual(loaded["homework"], "custom")
+            self.assertEqual(sync.slugify("Homework", loaded), "custom")
             self.assertIn("monopoly", loaded)
             self.assertEqual(loaded["monopoly"], sync.DEFAULT_SLUG_OVERRIDES["monopoly"])
-            self.assertEqual(loaded["Homework"], "custom")
 
     def test_slugify_explicit_overrides_camel_case_and_punctuation(self):
         self.assertEqual(sync.slugify("CustomName", {"customname": "mapped"}), "mapped")
