@@ -256,5 +256,5 @@
 </details>
 
 ---
-<sub>Live standings synced from <a href="https://open.kattis.com/users/kaleb-cole">open.kattis.com/users/kaleb-cole</a>. Repo inventory generated automatically from <code>Solved/</code> via GitHub Actions. Last verified: Dec 24, 2026 (PST).</sub>
+<sub>Live standings synced from <a href="https://open.kattis.com/users/kaleb-cole">open.kattis.com/users/kaleb-cole</a>. Repo inventory generated automatically from <code>Solved/</code> via GitHub Actions. Last verified: Dec 25, 2026 (PST).</sub>
 <!-- KATTIS:END -->
